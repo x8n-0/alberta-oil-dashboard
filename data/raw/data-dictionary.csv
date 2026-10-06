@@ -1,0 +1,20 @@
+Column,Data,Description
+Date,Month and year,Month of year from 2000 to present
+Region,NL,Newfoundland and Labrador
+Region,ON,Ontario
+Region,MB,Manitoba
+Region,NWT,Northwest Territories
+Region,SK,Saskatchewan
+Region,AB,Alberta
+Region,BC,British Columbia
+Region,NS,Nova Scotia
+Region,Canada,Canada
+Type,Light,Category of crude oil production
+Type,Heavy,Category of crude oil production
+Type,Upgraded,Category of crude oil production
+Type,Non-upgraded,Category of crude oil production
+Type,Condensate,Category of crude oil production
+Type,In situ bitumen,Category of crude oil production
+Type,Mined bitumen,Category of crude oil production
+Unité,Cubic metres per day,Metric units
+Unité,Barrels per day,Imperial/US units
