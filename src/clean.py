@@ -38,13 +38,21 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
     df["province"] = df["region"].map(PROVINCES)
     df["is_raw_bitumen"] = df["type"].isin(RAW_BITUMEN)
     df["is_total_row"] = df["type"].eq("Total")
+    # Mined bitumen is reported as exactly 0 until Dec 2007, then jumps to
+    # ~720k bbl/d. Mining was operating long before that (upgraded crude,
+    # mostly from mined bitumen, was already ~330k bbl/d in 2000), so these
+    # leading zeros mean "not reported separately", not "no production".
+    first_mined = df.loc[(df["type"] == "Mined bitumen") & (df["value"] > 0), "date"].min()
+    not_reported = (df["type"] == "Mined bitumen") & (df["date"] < first_mined)
+    df.loc[not_reported, "value"] = pd.NA
     return df
 
 
 def validate(df: pd.DataFrame) -> None:
-    assert df[["date", "unit", "region", "type", "value"]].notna().all().all(), "missing values"
+    assert df[["date", "unit", "region", "type"]].notna().all().all(), "missing keys"
+    assert df.loc[df["value"].isna(), "type"].eq("Mined bitumen").all(), "unexpected missing values"
     assert not df.duplicated(["date", "unit", "region", "type"]).any(), "duplicate keys"
-    assert (df["value"] >= 0).all(), "negative production"
+    assert (df["value"].dropna() >= 0).all(), "negative production"
     assert df["province"].notna().all(), "unknown region code"
     # Provinces (excluding raw bitumen) must reconcile with the published Canada total.
     for unit, g in df.groupby("unit"):

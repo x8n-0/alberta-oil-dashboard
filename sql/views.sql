@@ -45,9 +45,13 @@ SELECT (SELECT year FROM latest) AS year, province, ROUND(avg_bbl_per_day, 1) AS
 FROM annual
 ORDER BY share_pct DESC;
 
--- Alberta's raw bitumen by extraction method (mined vs in situ), monthly.
+-- Alberta's raw bitumen by extraction method (mined vs in situ), monthly,
+-- from Dec 2007 when mined bitumen starts being reported separately.
 DROP VIEW IF EXISTS v_alberta_bitumen;
 CREATE VIEW v_alberta_bitumen AS
 SELECT date, CAST(strftime('%Y', date) AS INTEGER) AS year, type AS method, value AS bbl_per_day
 FROM production
-WHERE unit = 'Barrels per day' AND region = 'AB' AND is_raw_bitumen = 1;
+WHERE unit = 'Barrels per day' AND region = 'AB' AND is_raw_bitumen = 1
+  -- Start when both methods are reported (mined bitumen begins Dec 2007).
+  AND date >= (SELECT MIN(date) FROM production
+               WHERE type = 'Mined bitumen' AND value IS NOT NULL);

@@ -17,7 +17,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-01-01,Cubic metres per day,NS,Condensate,15.74064516,Nova Scotia,False,False
 2000-01-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-01-01,Cubic metres per day,Canada,Total,341349.6764,Canada,False,True
-2000-01-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-01-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-01-01,Cubic metres per day,AB,In situ bitumen,41956.0,Alberta,True,False
 2000-02-01,Cubic metres per day,NL,Light,22559.3931,Newfoundland and Labrador,False,False
 2000-02-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -37,7 +37,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-02-01,Cubic metres per day,NS,Condensate,653.3037931,Nova Scotia,False,False
 2000-02-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-02-01,Cubic metres per day,Canada,Total,343563.9136,Canada,False,True
-2000-02-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-02-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-02-01,Cubic metres per day,AB,In situ bitumen,42643.0,Alberta,True,False
 2000-03-01,Cubic metres per day,NL,Light,24255.30645,Newfoundland and Labrador,False,False
 2000-03-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -57,7 +57,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-03-01,Cubic metres per day,NS,Condensate,917.5280645,Nova Scotia,False,False
 2000-03-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-03-01,Cubic metres per day,Canada,Total,330753.0182,Canada,False,True
-2000-03-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-03-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-03-01,Cubic metres per day,AB,In situ bitumen,42821.0,Alberta,True,False
 2000-04-01,Cubic metres per day,NL,Light,22406.69667,Newfoundland and Labrador,False,False
 2000-04-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -77,7 +77,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-04-01,Cubic metres per day,NS,Condensate,1114.946,Nova Scotia,False,False
 2000-04-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-04-01,Cubic metres per day,Canada,Total,340169.9113,Canada,False,True
-2000-04-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-04-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-04-01,Cubic metres per day,AB,In situ bitumen,44889.0,Alberta,True,False
 2000-05-01,Cubic metres per day,NL,Light,26930.25484,Newfoundland and Labrador,False,False
 2000-05-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -97,7 +97,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-05-01,Cubic metres per day,NS,Condensate,1060.917097,Nova Scotia,False,False
 2000-05-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-05-01,Cubic metres per day,Canada,Total,347465.4712,Canada,False,True
-2000-05-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-05-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-05-01,Cubic metres per day,AB,In situ bitumen,45423.0,Alberta,True,False
 2000-06-01,Cubic metres per day,NL,Light,22511.19,Newfoundland and Labrador,False,False
 2000-06-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -117,7 +117,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-06-01,Cubic metres per day,NS,Condensate,1127.348667,Nova Scotia,False,False
 2000-06-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-06-01,Cubic metres per day,Canada,Total,346918.6488,Canada,False,True
-2000-06-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-06-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-06-01,Cubic metres per day,AB,In situ bitumen,46610.0,Alberta,True,False
 2000-07-01,Cubic metres per day,NL,Light,23673.61935,Newfoundland and Labrador,False,False
 2000-07-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -137,7 +137,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-07-01,Cubic metres per day,NS,Condensate,1226.381935,Nova Scotia,False,False
 2000-07-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-07-01,Cubic metres per day,Canada,Total,341960.5077,Canada,False,True
-2000-07-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-07-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-07-01,Cubic metres per day,AB,In situ bitumen,45801.0,Alberta,True,False
 2000-08-01,Cubic metres per day,NL,Light,15013.3129,Newfoundland and Labrador,False,False
 2000-08-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -157,7 +157,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-08-01,Cubic metres per day,NS,Condensate,1204.75871,Nova Scotia,False,False
 2000-08-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-08-01,Cubic metres per day,Canada,Total,345888.4506,Canada,False,True
-2000-08-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-08-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-08-01,Cubic metres per day,AB,In situ bitumen,46125.0,Alberta,True,False
 2000-09-01,Cubic metres per day,NL,Light,24700.27,Newfoundland and Labrador,False,False
 2000-09-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -177,7 +177,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-09-01,Cubic metres per day,NS,Condensate,1157.77,Nova Scotia,False,False
 2000-09-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-09-01,Cubic metres per day,Canada,Total,347887.0483,Canada,False,True
-2000-09-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-09-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-09-01,Cubic metres per day,AB,In situ bitumen,45904.0,Alberta,True,False
 2000-10-01,Cubic metres per day,NL,Light,24371.8,Newfoundland and Labrador,False,False
 2000-10-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -197,7 +197,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-10-01,Cubic metres per day,NS,Condensate,1162.800323,Nova Scotia,False,False
 2000-10-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-10-01,Cubic metres per day,Canada,Total,338760.4879,Canada,False,True
-2000-10-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-10-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-10-01,Cubic metres per day,AB,In situ bitumen,46449.0,Alberta,True,False
 2000-11-01,Cubic metres per day,NL,Light,21369.31333,Newfoundland and Labrador,False,False
 2000-11-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -217,7 +217,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-11-01,Cubic metres per day,NS,Condensate,1288.504667,Nova Scotia,False,False
 2000-11-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-11-01,Cubic metres per day,Canada,Total,349583.8761,Canada,False,True
-2000-11-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-11-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-11-01,Cubic metres per day,AB,In situ bitumen,49708.0,Alberta,True,False
 2000-12-01,Cubic metres per day,NL,Light,22902.62903,Newfoundland and Labrador,False,False
 2000-12-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -237,7 +237,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-12-01,Cubic metres per day,NS,Condensate,1201.119032,Nova Scotia,False,False
 2000-12-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2000-12-01,Cubic metres per day,Canada,Total,351093.6997,Canada,False,True
-2000-12-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-12-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2000-12-01,Cubic metres per day,AB,In situ bitumen,50501.0,Alberta,True,False
 2001-01-01,Cubic metres per day,NL,Light,21058.56774,Newfoundland and Labrador,False,False
 2001-01-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -257,7 +257,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-01-01,Cubic metres per day,NS,Condensate,1227.468065,Nova Scotia,False,False
 2001-01-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-01-01,Cubic metres per day,Canada,Total,348996.757,Canada,False,True
-2001-01-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-01-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-01-01,Cubic metres per day,AB,In situ bitumen,48491.0,Alberta,True,False
 2001-02-01,Cubic metres per day,NL,Light,23228.98929,Newfoundland and Labrador,False,False
 2001-02-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -277,7 +277,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-02-01,Cubic metres per day,NS,Condensate,1336.727143,Nova Scotia,False,False
 2001-02-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-02-01,Cubic metres per day,Canada,Total,353389.1464,Canada,False,True
-2001-02-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-02-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-02-01,Cubic metres per day,AB,In situ bitumen,46750.0,Alberta,True,False
 2001-03-01,Cubic metres per day,NL,Light,22347.02581,Newfoundland and Labrador,False,False
 2001-03-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -297,7 +297,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-03-01,Cubic metres per day,NS,Condensate,1424.298065,Nova Scotia,False,False
 2001-03-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-03-01,Cubic metres per day,Canada,Total,354151.3885,Canada,False,True
-2001-03-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-03-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-03-01,Cubic metres per day,AB,In situ bitumen,49317.0,Alberta,True,False
 2001-04-01,Cubic metres per day,NL,Light,22315.0,Newfoundland and Labrador,False,False
 2001-04-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -317,7 +317,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-04-01,Cubic metres per day,NS,Condensate,1338.392333,Nova Scotia,False,False
 2001-04-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-04-01,Cubic metres per day,Canada,Total,337480.4513,Canada,False,True
-2001-04-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-04-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-04-01,Cubic metres per day,AB,In situ bitumen,47607.0,Alberta,True,False
 2001-05-01,Cubic metres per day,NL,Light,22649.88387,Newfoundland and Labrador,False,False
 2001-05-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -337,7 +337,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-05-01,Cubic metres per day,NS,Condensate,1511.851935,Nova Scotia,False,False
 2001-05-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-05-01,Cubic metres per day,Canada,Total,351710.8732,Canada,False,True
-2001-05-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-05-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-05-01,Cubic metres per day,AB,In situ bitumen,50385.0,Alberta,True,False
 2001-06-01,Cubic metres per day,NL,Light,21988.20333,Newfoundland and Labrador,False,False
 2001-06-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -357,7 +357,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-06-01,Cubic metres per day,NS,Condensate,1445.215333,Nova Scotia,False,False
 2001-06-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-06-01,Cubic metres per day,Canada,Total,337328.5641,Canada,False,True
-2001-06-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-06-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-06-01,Cubic metres per day,AB,In situ bitumen,51036.0,Alberta,True,False
 2001-07-01,Cubic metres per day,NL,Light,22235.91935,Newfoundland and Labrador,False,False
 2001-07-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -377,7 +377,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-07-01,Cubic metres per day,NS,Condensate,1531.704194,Nova Scotia,False,False
 2001-07-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-07-01,Cubic metres per day,Canada,Total,340812.8042,Canada,False,True
-2001-07-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-07-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-07-01,Cubic metres per day,AB,In situ bitumen,48539.0,Alberta,True,False
 2001-08-01,Cubic metres per day,NL,Light,21039.23548,Newfoundland and Labrador,False,False
 2001-08-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -397,7 +397,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-08-01,Cubic metres per day,NS,Condensate,1801.673548,Nova Scotia,False,False
 2001-08-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-08-01,Cubic metres per day,Canada,Total,341067.2552,Canada,False,True
-2001-08-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-08-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-08-01,Cubic metres per day,AB,In situ bitumen,47138.0,Alberta,True,False
 2001-09-01,Cubic metres per day,NL,Light,23565.17667,Newfoundland and Labrador,False,False
 2001-09-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -417,7 +417,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-09-01,Cubic metres per day,NS,Condensate,1723.85,Nova Scotia,False,False
 2001-09-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-09-01,Cubic metres per day,Canada,Total,332738.3815,Canada,False,True
-2001-09-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-09-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-09-01,Cubic metres per day,AB,In situ bitumen,46500.0,Alberta,True,False
 2001-10-01,Cubic metres per day,NL,Light,28196.75806,Newfoundland and Labrador,False,False
 2001-10-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -437,7 +437,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-10-01,Cubic metres per day,NS,Condensate,1733.759677,Nova Scotia,False,False
 2001-10-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-10-01,Cubic metres per day,Canada,Total,348514.9403,Canada,False,True
-2001-10-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-10-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-10-01,Cubic metres per day,AB,In situ bitumen,47241.0,Alberta,True,False
 2001-11-01,Cubic metres per day,NL,Light,27657.64,Newfoundland and Labrador,False,False
 2001-11-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -457,7 +457,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-11-01,Cubic metres per day,NS,Condensate,1750.613,Nova Scotia,False,False
 2001-11-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-11-01,Cubic metres per day,Canada,Total,355081.4363,Canada,False,True
-2001-11-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-11-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-11-01,Cubic metres per day,AB,In situ bitumen,45949.0,Alberta,True,False
 2001-12-01,Cubic metres per day,NL,Light,27472.22903,Newfoundland and Labrador,False,False
 2001-12-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -477,7 +477,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-12-01,Cubic metres per day,NS,Condensate,1873.737097,Nova Scotia,False,False
 2001-12-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2001-12-01,Cubic metres per day,Canada,Total,355977.2919,Canada,False,True
-2001-12-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-12-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2001-12-01,Cubic metres per day,AB,In situ bitumen,45119.0,Alberta,True,False
 2002-01-01,Cubic metres per day,NL,Light,30355.25806,Newfoundland and Labrador,False,False
 2002-01-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -497,7 +497,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-01-01,Cubic metres per day,NS,Condensate,1710.037742,Nova Scotia,False,False
 2002-01-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-01-01,Cubic metres per day,Canada,Total,351634.2926,Canada,False,True
-2002-01-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-01-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-01-01,Cubic metres per day,AB,In situ bitumen,43534.54516,Alberta,True,False
 2002-02-01,Cubic metres per day,NL,Light,42096.82143,Newfoundland and Labrador,False,False
 2002-02-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -517,7 +517,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-02-01,Cubic metres per day,NS,Condensate,1715.685,Nova Scotia,False,False
 2002-02-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-02-01,Cubic metres per day,Canada,Total,373346.6921,Canada,False,True
-2002-02-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-02-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-02-01,Cubic metres per day,AB,In situ bitumen,43337.625,Alberta,True,False
 2002-03-01,Cubic metres per day,NL,Light,42711.74194,Newfoundland and Labrador,False,False
 2002-03-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -537,7 +537,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-03-01,Cubic metres per day,NS,Condensate,1788.129677,Nova Scotia,False,False
 2002-03-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-03-01,Cubic metres per day,Canada,Total,366242.291,Canada,False,True
-2002-03-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-03-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-03-01,Cubic metres per day,AB,In situ bitumen,45403.34839,Alberta,True,False
 2002-04-01,Cubic metres per day,NL,Light,49227.0,Newfoundland and Labrador,False,False
 2002-04-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -557,7 +557,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-04-01,Cubic metres per day,NS,Condensate,1681.633333,Nova Scotia,False,False
 2002-04-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-04-01,Cubic metres per day,Canada,Total,373992.8873,Canada,False,True
-2002-04-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-04-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-04-01,Cubic metres per day,AB,In situ bitumen,46317.37667,Alberta,True,False
 2002-05-01,Cubic metres per day,NL,Light,48371.41935,Newfoundland and Labrador,False,False
 2002-05-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -577,7 +577,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-05-01,Cubic metres per day,NS,Condensate,1489.092581,Nova Scotia,False,False
 2002-05-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-05-01,Cubic metres per day,Canada,Total,360638.2861,Canada,False,True
-2002-05-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-05-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-05-01,Cubic metres per day,AB,In situ bitumen,46716.23548,Alberta,True,False
 2002-06-01,Cubic metres per day,NL,Light,48900.36667,Newfoundland and Labrador,False,False
 2002-06-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -597,7 +597,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-06-01,Cubic metres per day,NS,Condensate,1613.551,Nova Scotia,False,False
 2002-06-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-06-01,Cubic metres per day,Canada,Total,358745.7343,Canada,False,True
-2002-06-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-06-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-06-01,Cubic metres per day,AB,In situ bitumen,47986.88,Alberta,True,False
 2002-07-01,Cubic metres per day,NL,Light,50718.64516,Newfoundland and Labrador,False,False
 2002-07-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -617,7 +617,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-07-01,Cubic metres per day,NS,Condensate,1721.933226,Nova Scotia,False,False
 2002-07-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-07-01,Cubic metres per day,Canada,Total,373601.6816,Canada,False,True
-2002-07-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-07-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-07-01,Cubic metres per day,AB,In situ bitumen,48759.66129,Alberta,True,False
 2002-08-01,Cubic metres per day,NL,Light,36085.09677,Newfoundland and Labrador,False,False
 2002-08-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -637,7 +637,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-08-01,Cubic metres per day,NS,Condensate,1752.875484,Nova Scotia,False,False
 2002-08-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-08-01,Cubic metres per day,Canada,Total,367483.8239,Canada,False,True
-2002-08-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-08-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-08-01,Cubic metres per day,AB,In situ bitumen,49788.0871,Alberta,True,False
 2002-09-01,Cubic metres per day,NL,Light,33002.13333,Newfoundland and Labrador,False,False
 2002-09-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -657,7 +657,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-09-01,Cubic metres per day,NS,Condensate,1716.680333,Nova Scotia,False,False
 2002-09-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-09-01,Cubic metres per day,Canada,Total,365430.8437,Canada,False,True
-2002-09-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-09-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-09-01,Cubic metres per day,AB,In situ bitumen,50198.02,Alberta,True,False
 2002-10-01,Cubic metres per day,NL,Light,53209.03226,Newfoundland and Labrador,False,False
 2002-10-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -677,7 +677,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-10-01,Cubic metres per day,NS,Condensate,1483.86,Nova Scotia,False,False
 2002-10-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-10-01,Cubic metres per day,Canada,Total,382287.1471,Canada,False,True
-2002-10-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-10-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-10-01,Cubic metres per day,AB,In situ bitumen,48834.63548,Alberta,True,False
 2002-11-01,Cubic metres per day,NL,Light,56749.4,Newfoundland and Labrador,False,False
 2002-11-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -697,7 +697,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-11-01,Cubic metres per day,NS,Condensate,1931.492,Nova Scotia,False,False
 2002-11-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-11-01,Cubic metres per day,Canada,Total,386341.2787,Canada,False,True
-2002-11-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-11-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-11-01,Cubic metres per day,AB,In situ bitumen,50697.10333,Alberta,True,False
 2002-12-01,Cubic metres per day,NL,Light,53795.48387,Newfoundland and Labrador,False,False
 2002-12-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -717,7 +717,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-12-01,Cubic metres per day,NS,Condensate,2080.263871,Nova Scotia,False,False
 2002-12-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2002-12-01,Cubic metres per day,Canada,Total,388862.6413,Canada,False,True
-2002-12-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-12-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2002-12-01,Cubic metres per day,AB,In situ bitumen,50116.38065,Alberta,True,False
 2003-01-01,Cubic metres per day,NL,Light,52659.58065,Newfoundland and Labrador,False,False
 2003-01-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -737,7 +737,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-01-01,Cubic metres per day,NS,Condensate,1641.077419,Nova Scotia,False,False
 2003-01-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-01-01,Cubic metres per day,Canada,Total,376146.4717,Canada,False,True
-2003-01-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-01-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-01-01,Cubic metres per day,AB,In situ bitumen,52284.63871,Alberta,True,False
 2003-02-01,Cubic metres per day,NL,Light,45517.92857,Newfoundland and Labrador,False,False
 2003-02-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -757,7 +757,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-02-01,Cubic metres per day,NS,Condensate,1377.480357,Nova Scotia,False,False
 2003-02-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-02-01,Cubic metres per day,Canada,Total,372909.3263,Canada,False,True
-2003-02-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-02-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-02-01,Cubic metres per day,AB,In situ bitumen,53457.18214,Alberta,True,False
 2003-03-01,Cubic metres per day,NL,Light,57992.09677,Newfoundland and Labrador,False,False
 2003-03-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -777,7 +777,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-03-01,Cubic metres per day,NS,Condensate,1518.893548,Nova Scotia,False,False
 2003-03-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-03-01,Cubic metres per day,Canada,Total,375678.4419,Canada,False,True
-2003-03-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-03-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-03-01,Cubic metres per day,AB,In situ bitumen,54107.50968,Alberta,True,False
 2003-04-01,Cubic metres per day,NL,Light,52313.0,Newfoundland and Labrador,False,False
 2003-04-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -797,7 +797,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-04-01,Cubic metres per day,NS,Condensate,1664.635333,Nova Scotia,False,False
 2003-04-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-04-01,Cubic metres per day,Canada,Total,370811.3487,Canada,False,True
-2003-04-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-04-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-04-01,Cubic metres per day,AB,In situ bitumen,53261.30333,Alberta,True,False
 2003-05-01,Cubic metres per day,NL,Light,55089.80645,Newfoundland and Labrador,False,False
 2003-05-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -817,7 +817,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-05-01,Cubic metres per day,NS,Condensate,1668.493871,Nova Scotia,False,False
 2003-05-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-05-01,Cubic metres per day,Canada,Total,384086.139,Canada,False,True
-2003-05-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-05-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-05-01,Cubic metres per day,AB,In situ bitumen,55408.24839,Alberta,True,False
 2003-06-01,Cubic metres per day,NL,Light,62579.36667,Newfoundland and Labrador,False,False
 2003-06-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -837,7 +837,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-06-01,Cubic metres per day,NS,Condensate,1558.65,Nova Scotia,False,False
 2003-06-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-06-01,Cubic metres per day,Canada,Total,398954.82,Canada,False,True
-2003-06-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-06-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-06-01,Cubic metres per day,AB,In situ bitumen,56265.31333,Alberta,True,False
 2003-07-01,Cubic metres per day,NL,Light,58087.45161,Newfoundland and Labrador,False,False
 2003-07-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -857,7 +857,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-07-01,Cubic metres per day,NS,Condensate,1557.480645,Nova Scotia,False,False
 2003-07-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-07-01,Cubic metres per day,Canada,Total,411870.6742,Canada,False,True
-2003-07-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-07-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-07-01,Cubic metres per day,AB,In situ bitumen,56257.1871,Alberta,True,False
 2003-08-01,Cubic metres per day,NL,Light,45012.09677,Newfoundland and Labrador,False,False
 2003-08-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -877,7 +877,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-08-01,Cubic metres per day,NS,Condensate,1366.712903,Nova Scotia,False,False
 2003-08-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-08-01,Cubic metres per day,Canada,Total,392752.3032,Canada,False,True
-2003-08-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-08-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-08-01,Cubic metres per day,AB,In situ bitumen,56874.25161,Alberta,True,False
 2003-09-01,Cubic metres per day,NL,Light,51607.83333,Newfoundland and Labrador,False,False
 2003-09-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -897,7 +897,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-09-01,Cubic metres per day,NS,Condensate,1405.983333,Nova Scotia,False,False
 2003-09-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-09-01,Cubic metres per day,Canada,Total,395601.6067,Canada,False,True
-2003-09-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-09-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-09-01,Cubic metres per day,AB,In situ bitumen,56338.76,Alberta,True,False
 2003-10-01,Cubic metres per day,NL,Light,54815.77419,Newfoundland and Labrador,False,False
 2003-10-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -917,7 +917,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-10-01,Cubic metres per day,NS,Condensate,1378.690323,Nova Scotia,False,False
 2003-10-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-10-01,Cubic metres per day,Canada,Total,402413.4774,Canada,False,True
-2003-10-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-10-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-10-01,Cubic metres per day,AB,In situ bitumen,56356.8871,Alberta,True,False
 2003-11-01,Cubic metres per day,NL,Light,55062.86667,Newfoundland and Labrador,False,False
 2003-11-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -937,7 +937,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-11-01,Cubic metres per day,NS,Condensate,1378.096667,Nova Scotia,False,False
 2003-11-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-11-01,Cubic metres per day,Canada,Total,402195.187,Canada,False,True
-2003-11-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-11-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-11-01,Cubic metres per day,AB,In situ bitumen,57462.15333,Alberta,True,False
 2003-12-01,Cubic metres per day,NL,Light,51445.90323,Newfoundland and Labrador,False,False
 2003-12-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -957,7 +957,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-12-01,Cubic metres per day,NS,Condensate,1527.980645,Nova Scotia,False,False
 2003-12-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2003-12-01,Cubic metres per day,Canada,Total,415880.0194,Canada,False,True
-2003-12-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-12-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2003-12-01,Cubic metres per day,AB,In situ bitumen,57894.94516,Alberta,True,False
 2004-01-01,Cubic metres per day,NL,Light,49921.45161,Newfoundland and Labrador,False,False
 2004-01-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -977,7 +977,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-01-01,Cubic metres per day,NS,Condensate,1456.854839,Nova Scotia,False,False
 2004-01-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-01-01,Cubic metres per day,Canada,Total,400785.871,Canada,False,True
-2004-01-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-01-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-01-01,Cubic metres per day,AB,In situ bitumen,56556.34194,Alberta,True,False
 2004-02-01,Cubic metres per day,NL,Light,58213.82759,Newfoundland and Labrador,False,False
 2004-02-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -997,7 +997,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-02-01,Cubic metres per day,NS,Condensate,1403.755172,Nova Scotia,False,False
 2004-02-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-02-01,Cubic metres per day,Canada,Total,420078.9983,Canada,False,True
-2004-02-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-02-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-02-01,Cubic metres per day,AB,In situ bitumen,56270.77931,Alberta,True,False
 2004-03-01,Cubic metres per day,NL,Light,52135.64516,Newfoundland and Labrador,False,False
 2004-03-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1017,7 +1017,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-03-01,Cubic metres per day,NS,Condensate,1450.367742,Nova Scotia,False,False
 2004-03-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-03-01,Cubic metres per day,Canada,Total,411159.1935,Canada,False,True
-2004-03-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-03-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-03-01,Cubic metres per day,AB,In situ bitumen,58159.44516,Alberta,True,False
 2004-04-01,Cubic metres per day,NL,Light,49547.9,Newfoundland and Labrador,False,False
 2004-04-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1037,7 +1037,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-04-01,Cubic metres per day,NS,Condensate,1354.6,Nova Scotia,False,False
 2004-04-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-04-01,Cubic metres per day,Canada,Total,392647.48,Canada,False,True
-2004-04-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-04-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-04-01,Cubic metres per day,AB,In situ bitumen,58339.48333,Alberta,True,False
 2004-05-01,Cubic metres per day,NL,Light,54293.41935,Newfoundland and Labrador,False,False
 2004-05-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1057,7 +1057,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-05-01,Cubic metres per day,NS,Condensate,1273.212903,Nova Scotia,False,False
 2004-05-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-05-01,Cubic metres per day,Canada,Total,407257.8419,Canada,False,True
-2004-05-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-05-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-05-01,Cubic metres per day,AB,In situ bitumen,57218.3,Alberta,True,False
 2004-06-01,Cubic metres per day,NL,Light,58786.73333,Newfoundland and Labrador,False,False
 2004-06-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1077,7 +1077,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-06-01,Cubic metres per day,NS,Condensate,1264.926667,Nova Scotia,False,False
 2004-06-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-06-01,Cubic metres per day,Canada,Total,405132.3533,Canada,False,True
-2004-06-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-06-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-06-01,Cubic metres per day,AB,In situ bitumen,59693.93,Alberta,True,False
 2004-07-01,Cubic metres per day,NL,Light,54703.96774,Newfoundland and Labrador,False,False
 2004-07-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1097,7 +1097,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-07-01,Cubic metres per day,NS,Condensate,1127.451613,Nova Scotia,False,False
 2004-07-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-07-01,Cubic metres per day,Canada,Total,406143.3097,Canada,False,True
-2004-07-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-07-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-07-01,Cubic metres per day,AB,In situ bitumen,61848.36774,Alberta,True,False
 2004-08-01,Cubic metres per day,NL,Light,42891.22581,Newfoundland and Labrador,False,False
 2004-08-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1117,7 +1117,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-08-01,Cubic metres per day,NS,Condensate,1187.732258,Nova Scotia,False,False
 2004-08-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-08-01,Cubic metres per day,Canada,Total,411059.7226,Canada,False,True
-2004-08-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-08-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-08-01,Cubic metres per day,AB,In situ bitumen,61952.26129,Alberta,True,False
 2004-09-01,Cubic metres per day,NL,Light,43130.4,Newfoundland and Labrador,False,False
 2004-09-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1137,7 +1137,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-09-01,Cubic metres per day,NS,Condensate,1192.52,Nova Scotia,False,False
 2004-09-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-09-01,Cubic metres per day,Canada,Total,401366.8767,Canada,False,True
-2004-09-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-09-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-09-01,Cubic metres per day,AB,In situ bitumen,61800.44333,Alberta,True,False
 2004-10-01,Cubic metres per day,NL,Light,49154.90323,Newfoundland and Labrador,False,False
 2004-10-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1157,7 +1157,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-10-01,Cubic metres per day,NS,Condensate,1059.322581,Nova Scotia,False,False
 2004-10-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-10-01,Cubic metres per day,Canada,Total,397584.6548,Canada,False,True
-2004-10-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-10-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-10-01,Cubic metres per day,AB,In situ bitumen,67407.30645,Alberta,True,False
 2004-11-01,Cubic metres per day,NL,Light,47491.26667,Newfoundland and Labrador,False,False
 2004-11-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1177,7 +1177,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-11-01,Cubic metres per day,NS,Condensate,1024.313333,Nova Scotia,False,False
 2004-11-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-11-01,Cubic metres per day,Canada,Total,407317.34,Canada,False,True
-2004-11-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-11-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-11-01,Cubic metres per day,AB,In situ bitumen,69118.98,Alberta,True,False
 2004-12-01,Cubic metres per day,NL,Light,38568.6129,Newfoundland and Labrador,False,False
 2004-12-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1197,7 +1197,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-12-01,Cubic metres per day,NS,Condensate,1395.051613,Nova Scotia,False,False
 2004-12-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2004-12-01,Cubic metres per day,Canada,Total,389277.9258,Canada,False,True
-2004-12-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-12-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2004-12-01,Cubic metres per day,AB,In situ bitumen,67794.60323,Alberta,True,False
 2005-01-01,Cubic metres per day,NL,Light,55424.93548,Newfoundland and Labrador,False,False
 2005-01-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1217,7 +1217,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-01-01,Cubic metres per day,NS,Condensate,1541.919355,Nova Scotia,False,False
 2005-01-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-01-01,Cubic metres per day,Canada,Total,377408.8226,Canada,False,True
-2005-01-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-01-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-01-01,Cubic metres per day,AB,In situ bitumen,66379.0,Alberta,True,False
 2005-02-01,Cubic metres per day,NL,Light,50827.42857,Newfoundland and Labrador,False,False
 2005-02-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1237,7 +1237,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-02-01,Cubic metres per day,NS,Condensate,1841.825,Nova Scotia,False,False
 2005-02-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-02-01,Cubic metres per day,Canada,Total,386787.2536,Canada,False,True
-2005-02-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-02-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-02-01,Cubic metres per day,AB,In situ bitumen,67406.0,Alberta,True,False
 2005-03-01,Cubic metres per day,NL,Light,43423.74194,Newfoundland and Labrador,False,False
 2005-03-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1257,7 +1257,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-03-01,Cubic metres per day,NS,Condensate,1800.222581,Nova Scotia,False,False
 2005-03-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-03-01,Cubic metres per day,Canada,Total,374066.4903,Canada,False,True
-2005-03-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-03-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-03-01,Cubic metres per day,AB,In situ bitumen,68174.0,Alberta,True,False
 2005-04-01,Cubic metres per day,NL,Light,48945.13333,Newfoundland and Labrador,False,False
 2005-04-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1277,7 +1277,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-04-01,Cubic metres per day,NS,Condensate,1860.436667,Nova Scotia,False,False
 2005-04-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-04-01,Cubic metres per day,Canada,Total,383141.74,Canada,False,True
-2005-04-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-04-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-04-01,Cubic metres per day,AB,In situ bitumen,65462.0,Alberta,True,False
 2005-05-01,Cubic metres per day,NL,Light,51931.3871,Newfoundland and Labrador,False,False
 2005-05-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1297,7 +1297,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-05-01,Cubic metres per day,NS,Condensate,1690.764516,Nova Scotia,False,False
 2005-05-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-05-01,Cubic metres per day,Canada,Total,390929.829,Canada,False,True
-2005-05-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-05-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-05-01,Cubic metres per day,AB,In situ bitumen,66251.0,Alberta,True,False
 2005-06-01,Cubic metres per day,NL,Light,47161.46667,Newfoundland and Labrador,False,False
 2005-06-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1317,7 +1317,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-06-01,Cubic metres per day,NS,Condensate,1942.25,Nova Scotia,False,False
 2005-06-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-06-01,Cubic metres per day,Canada,Total,387200.29,Canada,False,True
-2005-06-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-06-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-06-01,Cubic metres per day,AB,In situ bitumen,66926.0,Alberta,True,False
 2005-07-01,Cubic metres per day,NL,Light,49871.6129,Newfoundland and Labrador,False,False
 2005-07-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1337,7 +1337,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-07-01,Cubic metres per day,NS,Condensate,2090.951613,Nova Scotia,False,False
 2005-07-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-07-01,Cubic metres per day,Canada,Total,389016.0677,Canada,False,True
-2005-07-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-07-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-07-01,Cubic metres per day,AB,In situ bitumen,70579.0,Alberta,True,False
 2005-08-01,Cubic metres per day,NL,Light,46192.93548,Newfoundland and Labrador,False,False
 2005-08-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1357,7 +1357,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-08-01,Cubic metres per day,NS,Condensate,2408.248387,Nova Scotia,False,False
 2005-08-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-08-01,Cubic metres per day,Canada,Total,393671.8806,Canada,False,True
-2005-08-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-08-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-08-01,Cubic metres per day,AB,In situ bitumen,70479.0,Alberta,True,False
 2005-09-01,Cubic metres per day,NL,Light,30944.73333,Newfoundland and Labrador,False,False
 2005-09-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1377,7 +1377,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-09-01,Cubic metres per day,NS,Condensate,2363.236667,Nova Scotia,False,False
 2005-09-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-09-01,Cubic metres per day,Canada,Total,379645.22,Canada,False,True
-2005-09-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-09-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-09-01,Cubic metres per day,AB,In situ bitumen,69224.0,Alberta,True,False
 2005-10-01,Cubic metres per day,NL,Light,42506.80645,Newfoundland and Labrador,False,False
 2005-10-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1397,7 +1397,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-10-01,Cubic metres per day,NS,Condensate,2343.409677,Nova Scotia,False,False
 2005-10-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-10-01,Cubic metres per day,Canada,Total,407686.0613,Canada,False,True
-2005-10-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-10-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-10-01,Cubic metres per day,AB,In situ bitumen,72528.0,Alberta,True,False
 2005-11-01,Cubic metres per day,NL,Light,54736.9,Newfoundland and Labrador,False,False
 2005-11-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1417,7 +1417,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-11-01,Cubic metres per day,NS,Condensate,2380.15,Nova Scotia,False,False
 2005-11-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-11-01,Cubic metres per day,Canada,Total,429518.8967,Canada,False,True
-2005-11-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-11-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-11-01,Cubic metres per day,AB,In situ bitumen,75388.0,Alberta,True,False
 2005-12-01,Cubic metres per day,NL,Light,59474.3871,Newfoundland and Labrador,False,False
 2005-12-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1437,7 +1437,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-12-01,Cubic metres per day,NS,Condensate,2381.812903,Nova Scotia,False,False
 2005-12-01,Cubic metres per day,SK,Condensate,85.0,Saskatchewan,False,False
 2005-12-01,Cubic metres per day,Canada,Total,440632.3065,Canada,False,True
-2005-12-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-12-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2005-12-01,Cubic metres per day,AB,In situ bitumen,77186.0,Alberta,True,False
 2006-01-01,Cubic metres per day,NL,Light,48873.54839,Newfoundland and Labrador,False,False
 2006-01-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1457,7 +1457,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-01-01,Cubic metres per day,NS,Condensate,2359.593548,Nova Scotia,False,False
 2006-01-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-01-01,Cubic metres per day,Canada,Total,426208.4158,Canada,False,True
-2006-01-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-01-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-01-01,Cubic metres per day,AB,In situ bitumen,75091.9,Alberta,True,False
 2006-02-01,Cubic metres per day,NL,Light,49182.75,Newfoundland and Labrador,False,False
 2006-02-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1477,7 +1477,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-02-01,Cubic metres per day,NS,Condensate,2329.021429,Nova Scotia,False,False
 2006-02-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-02-01,Cubic metres per day,Canada,Total,410918.7828,Canada,False,True
-2006-02-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-02-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-02-01,Cubic metres per day,AB,In situ bitumen,74043.9,Alberta,True,False
 2006-03-01,Cubic metres per day,NL,Light,53732.32258,Newfoundland and Labrador,False,False
 2006-03-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1497,7 +1497,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-03-01,Cubic metres per day,NS,Condensate,1857.06129,Nova Scotia,False,False
 2006-03-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-03-01,Cubic metres per day,Canada,Total,402146.1034,Canada,False,True
-2006-03-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-03-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-03-01,Cubic metres per day,AB,In situ bitumen,75921.0,Alberta,True,False
 2006-04-01,Cubic metres per day,NL,Light,47534.26667,Newfoundland and Labrador,False,False
 2006-04-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1517,7 +1517,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-04-01,Cubic metres per day,NS,Condensate,1582.116667,Nova Scotia,False,False
 2006-04-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-04-01,Cubic metres per day,Canada,Total,415221.0335,Canada,False,True
-2006-04-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-04-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-04-01,Cubic metres per day,AB,In situ bitumen,77517.2,Alberta,True,False
 2006-05-01,Cubic metres per day,NL,Light,41771.51613,Newfoundland and Labrador,False,False
 2006-05-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1537,7 +1537,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-05-01,Cubic metres per day,NS,Condensate,1605.258065,Nova Scotia,False,False
 2006-05-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-05-01,Cubic metres per day,Canada,Total,390017.2774,Canada,False,True
-2006-05-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-05-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-05-01,Cubic metres per day,AB,In situ bitumen,75865.0,Alberta,True,False
 2006-06-01,Cubic metres per day,NL,Light,43749.76667,Newfoundland and Labrador,False,False
 2006-06-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1557,7 +1557,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-06-01,Cubic metres per day,NS,Condensate,1713.593333,Nova Scotia,False,False
 2006-06-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-06-01,Cubic metres per day,Canada,Total,385135.544,Canada,False,True
-2006-06-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-06-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-06-01,Cubic metres per day,AB,In situ bitumen,81348.0,Alberta,True,False
 2006-07-01,Cubic metres per day,NL,Light,47518.54839,Newfoundland and Labrador,False,False
 2006-07-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1577,7 +1577,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-07-01,Cubic metres per day,NS,Condensate,2320.167742,Nova Scotia,False,False
 2006-07-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-07-01,Cubic metres per day,Canada,Total,409074.8426,Canada,False,True
-2006-07-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-07-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-07-01,Cubic metres per day,AB,In situ bitumen,80996.7,Alberta,True,False
 2006-08-01,Cubic metres per day,NL,Light,38509.87097,Newfoundland and Labrador,False,False
 2006-08-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1597,7 +1597,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-08-01,Cubic metres per day,NS,Condensate,2182.183871,Nova Scotia,False,False
 2006-08-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-08-01,Cubic metres per day,Canada,Total,419606.5828,Canada,False,True
-2006-08-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-08-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-08-01,Cubic metres per day,AB,In situ bitumen,79525.8,Alberta,True,False
 2006-09-01,Cubic metres per day,NL,Light,43905.93333,Newfoundland and Labrador,False,False
 2006-09-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1617,7 +1617,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-09-01,Cubic metres per day,NS,Condensate,1713.843333,Nova Scotia,False,False
 2006-09-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-09-01,Cubic metres per day,Canada,Total,426810.0423,Canada,False,True
-2006-09-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-09-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-09-01,Cubic metres per day,AB,In situ bitumen,80789.4,Alberta,True,False
 2006-10-01,Cubic metres per day,NL,Light,44381.48387,Newfoundland and Labrador,False,False
 2006-10-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1637,7 +1637,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-10-01,Cubic metres per day,NS,Condensate,2049.893548,Nova Scotia,False,False
 2006-10-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-10-01,Cubic metres per day,Canada,Total,435033.2136,Canada,False,True
-2006-10-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-10-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-10-01,Cubic metres per day,AB,In situ bitumen,77822.6,Alberta,True,False
 2006-11-01,Cubic metres per day,NL,Light,54694.23333,Newfoundland and Labrador,False,False
 2006-11-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1657,7 +1657,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-11-01,Cubic metres per day,NS,Condensate,1662.773333,Nova Scotia,False,False
 2006-11-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-11-01,Cubic metres per day,Canada,Total,438263.7476,Canada,False,True
-2006-11-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-11-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-11-01,Cubic metres per day,AB,In situ bitumen,82062.4,Alberta,True,False
 2006-12-01,Cubic metres per day,NL,Light,65501.67742,Newfoundland and Labrador,False,False
 2006-12-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1677,7 +1677,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-12-01,Cubic metres per day,NS,Condensate,1585.829032,Nova Scotia,False,False
 2006-12-01,Cubic metres per day,SK,Condensate,100.0,Saskatchewan,False,False
 2006-12-01,Cubic metres per day,Canada,Total,445829.4935,Canada,False,True
-2006-12-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-12-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2006-12-01,Cubic metres per day,AB,In situ bitumen,80770.3,Alberta,True,False
 2007-01-01,Cubic metres per day,NL,Light,56237.09677,Newfoundland and Labrador,False,False
 2007-01-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1697,7 +1697,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-01-01,Cubic metres per day,NS,Condensate,1757.032258,Nova Scotia,False,False
 2007-01-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-01-01,Cubic metres per day,Canada,Total,421897.583,Canada,False,True
-2007-01-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-01-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-01-01,Cubic metres per day,AB,In situ bitumen,79346.5,Alberta,True,False
 2007-02-01,Cubic metres per day,NL,Light,51255.96429,Newfoundland and Labrador,False,False
 2007-02-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1717,7 +1717,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-02-01,Cubic metres per day,NS,Condensate,1821.728571,Nova Scotia,False,False
 2007-02-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-02-01,Cubic metres per day,Canada,Total,430538.5365,Canada,False,True
-2007-02-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-02-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-02-01,Cubic metres per day,AB,In situ bitumen,80200.8,Alberta,True,False
 2007-03-01,Cubic metres per day,NL,Light,61303.96774,Newfoundland and Labrador,False,False
 2007-03-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1737,7 +1737,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-03-01,Cubic metres per day,NS,Condensate,1821.716129,Nova Scotia,False,False
 2007-03-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-03-01,Cubic metres per day,Canada,Total,452903.6768,Canada,False,True
-2007-03-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-03-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-03-01,Cubic metres per day,AB,In situ bitumen,81625.6,Alberta,True,False
 2007-04-01,Cubic metres per day,NL,Light,68055.83333,Newfoundland and Labrador,False,False
 2007-04-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1757,7 +1757,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-04-01,Cubic metres per day,NS,Condensate,1996.78,Nova Scotia,False,False
 2007-04-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-04-01,Cubic metres per day,Canada,Total,435363.9503,Canada,False,True
-2007-04-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-04-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-04-01,Cubic metres per day,AB,In situ bitumen,79759.0,Alberta,True,False
 2007-05-01,Cubic metres per day,NL,Light,67836.77419,Newfoundland and Labrador,False,False
 2007-05-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1777,7 +1777,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-05-01,Cubic metres per day,NS,Condensate,2191.896774,Nova Scotia,False,False
 2007-05-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-05-01,Cubic metres per day,Canada,Total,426618.3012,Canada,False,True
-2007-05-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-05-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-05-01,Cubic metres per day,AB,In situ bitumen,82157.2,Alberta,True,False
 2007-06-01,Cubic metres per day,NL,Light,59938.8,Newfoundland and Labrador,False,False
 2007-06-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1797,7 +1797,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-06-01,Cubic metres per day,NS,Condensate,1949.626667,Nova Scotia,False,False
 2007-06-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-06-01,Cubic metres per day,Canada,Total,414454.1671,Canada,False,True
-2007-06-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-06-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-06-01,Cubic metres per day,AB,In situ bitumen,84900.2,Alberta,True,False
 2007-07-01,Cubic metres per day,NL,Light,57508.03226,Newfoundland and Labrador,False,False
 2007-07-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1817,7 +1817,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-07-01,Cubic metres per day,NS,Condensate,1829.358065,Nova Scotia,False,False
 2007-07-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-07-01,Cubic metres per day,Canada,Total,430305.7315,Canada,False,True
-2007-07-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-07-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-07-01,Cubic metres per day,AB,In situ bitumen,85834.0,Alberta,True,False
 2007-08-01,Cubic metres per day,NL,Light,64899.09677,Newfoundland and Labrador,False,False
 2007-08-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1837,7 +1837,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-08-01,Cubic metres per day,NS,Condensate,2074.058065,Nova Scotia,False,False
 2007-08-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-08-01,Cubic metres per day,Canada,Total,466043.6348,Canada,False,True
-2007-08-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-08-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-08-01,Cubic metres per day,AB,In situ bitumen,89442.2,Alberta,True,False
 2007-09-01,Cubic metres per day,NL,Light,57881.1,Newfoundland and Labrador,False,False
 2007-09-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1857,7 +1857,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-09-01,Cubic metres per day,NS,Condensate,2118.316667,Nova Scotia,False,False
 2007-09-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-09-01,Cubic metres per day,Canada,Total,444323.9905,Canada,False,True
-2007-09-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-09-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-09-01,Cubic metres per day,AB,In situ bitumen,89111.1,Alberta,True,False
 2007-10-01,Cubic metres per day,NL,Light,54148.54839,Newfoundland and Labrador,False,False
 2007-10-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1877,7 +1877,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-10-01,Cubic metres per day,NS,Condensate,1494.93871,Nova Scotia,False,False
 2007-10-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-10-01,Cubic metres per day,Canada,Total,439265.0632,Canada,False,True
-2007-10-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-10-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-10-01,Cubic metres per day,AB,In situ bitumen,89441.9,Alberta,True,False
 2007-11-01,Cubic metres per day,NL,Light,55743.4,Newfoundland and Labrador,False,False
 2007-11-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -1897,7 +1897,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-11-01,Cubic metres per day,NS,Condensate,1767.41,Nova Scotia,False,False
 2007-11-01,Cubic metres per day,SK,Condensate,90.0,Saskatchewan,False,False
 2007-11-01,Cubic metres per day,Canada,Total,438495.3147,Canada,False,True
-2007-11-01,Cubic metres per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-11-01,Cubic metres per day,AB,Mined bitumen,,Alberta,True,False
 2007-11-01,Cubic metres per day,AB,In situ bitumen,91585.0,Alberta,True,False
 2007-12-01,Cubic metres per day,NL,Light,47640.51613,Newfoundland and Labrador,False,False
 2007-12-01,Cubic metres per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6017,7 +6017,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-01-01,Barrels per day,NS,Condensate,99.00550994,Nova Scotia,False,False
 2000-01-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-01-01,Barrels per day,Canada,Total,2147021.195,Canada,False,True
-2000-01-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-01-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-01-01,Barrels per day,AB,In situ bitumen,268224.47,Alberta,True,False
 2000-02-01,Barrels per day,NL,Light,141894.0707,Newfoundland and Labrador,False,False
 2000-02-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6037,7 +6037,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-02-01,Barrels per day,NS,Condensate,4109.150198,Nova Scotia,False,False
 2000-02-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-02-01,Barrels per day,Canada,Total,2160948.303,Canada,False,True
-2000-02-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-02-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-02-01,Barrels per day,AB,In situ bitumen,269344.09,Alberta,True,False
 2000-03-01,Barrels per day,NL,Light,152561.0265,Newfoundland and Labrador,False,False
 2000-03-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6057,7 +6057,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-03-01,Barrels per day,NS,Condensate,5771.06802,Nova Scotia,False,False
 2000-03-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-03-01,Barrels per day,Canada,Total,2080370.334,Canada,False,True
-2000-03-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-03-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-03-01,Barrels per day,AB,In situ bitumen,282351.81,Alberta,True,False
 2000-04-01,Barrels per day,NL,Light,140933.6407,Newfoundland and Labrador,False,False
 2000-04-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6077,7 +6077,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-04-01,Barrels per day,NS,Condensate,7012.787351,Nova Scotia,False,False
 2000-04-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-04-01,Barrels per day,Canada,Total,2139600.708,Canada,False,True
-2000-04-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-04-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-04-01,Barrels per day,AB,In situ bitumen,285710.67,Alberta,True,False
 2000-05-01,Barrels per day,NL,Light,169385.9169,Newfoundland and Labrador,False,False
 2000-05-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6097,7 +6097,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-05-01,Barrels per day,NS,Condensate,6672.956355,Nova Scotia,False,False
 2000-05-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-05-01,Barrels per day,Canada,Total,2185488.321,Canada,False,True
-2000-05-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-05-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-05-01,Barrels per day,AB,In situ bitumen,293176.9,Alberta,True,False
 2000-06-01,Barrels per day,NL,Light,141590.8829,Newfoundland and Labrador,False,False
 2000-06-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6117,7 +6117,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-06-01,Barrels per day,NS,Condensate,7090.797644,Nova Scotia,False,False
 2000-06-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-06-01,Barrels per day,Canada,Total,2182048.917,Canada,False,True
-2000-06-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-06-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-06-01,Barrels per day,AB,In situ bitumen,288088.29,Alberta,True,False
 2000-07-01,Barrels per day,NL,Light,148902.331,Newfoundland and Labrador,False,False
 2000-07-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6137,7 +6137,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-07-01,Barrels per day,NS,Condensate,7713.697098,Nova Scotia,False,False
 2000-07-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-07-01,Barrels per day,Canada,Total,2150863.202,Canada,False,True
-2000-07-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-07-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-07-01,Barrels per day,AB,In situ bitumen,290126.25,Alberta,True,False
 2000-08-01,Barrels per day,NL,Light,94430.7355,Newfoundland and Labrador,False,False
 2000-08-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6157,7 +6157,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-08-01,Barrels per day,NS,Condensate,7577.691332,Nova Scotia,False,False
 2000-08-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-08-01,Barrels per day,Canada,Total,2175569.176,Canada,False,True
-2000-08-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-08-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-08-01,Barrels per day,AB,In situ bitumen,288736.16,Alberta,True,False
 2000-09-01,Barrels per day,NL,Light,155359.7582,Newfoundland and Labrador,False,False
 2000-09-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6177,7 +6177,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-09-01,Barrels per day,NS,Condensate,7282.141746,Nova Scotia,False,False
 2000-09-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-09-01,Barrels per day,Canada,Total,2188139.956,Canada,False,True
-2000-09-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-09-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-09-01,Barrels per day,AB,In situ bitumen,292164.21,Alberta,True,False
 2000-10-01,Barrels per day,NL,Light,153293.7476,Newfoundland and Labrador,False,False
 2000-10-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6197,7 +6197,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-10-01,Barrels per day,NS,Condensate,7313.781469,Nova Scotia,False,False
 2000-10-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-10-01,Barrels per day,Canada,Total,2130735.717,Canada,False,True
-2000-10-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-10-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-10-01,Barrels per day,AB,In situ bitumen,312663.32,Alberta,True,False
 2000-11-01,Barrels per day,NL,Light,134408.707,Newfoundland and Labrador,False,False
 2000-11-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6217,7 +6217,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-11-01,Barrels per day,NS,Condensate,8104.436652,Nova Scotia,False,False
 2000-11-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-11-01,Barrels per day,Canada,Total,2198812.664,Canada,False,True
-2000-11-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-11-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-11-01,Barrels per day,AB,In situ bitumen,317651.29,Alberta,True,False
 2000-12-01,Barrels per day,NL,Light,144052.9561,Newfoundland and Labrador,False,False
 2000-12-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6237,7 +6237,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2000-12-01,Barrels per day,NS,Condensate,7554.798489,Nova Scotia,False,False
 2000-12-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2000-12-01,Barrels per day,Canada,Total,2208309.152,Canada,False,True
-2000-12-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2000-12-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2000-12-01,Barrels per day,AB,In situ bitumen,305008.39,Alberta,True,False
 2001-01-01,Barrels per day,NL,Light,132454.1794,Newfoundland and Labrador,False,False
 2001-01-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6257,7 +6257,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-01-01,Barrels per day,NS,Condensate,7720.528632,Nova Scotia,False,False
 2001-01-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-01-01,Barrels per day,Canada,Total,2195119.802,Canada,False,True
-2001-01-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-01-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-01-01,Barrels per day,AB,In situ bitumen,294057.5,Alberta,True,False
 2001-02-01,Barrels per day,NL,Light,146105.6968,Newfoundland and Labrador,False,False
 2001-02-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6277,7 +6277,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-02-01,Barrels per day,NS,Condensate,8407.746383,Nova Scotia,False,False
 2001-02-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-02-01,Barrels per day,Canada,Total,2222747.053,Canada,False,True
-2001-02-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-02-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-02-01,Barrels per day,AB,In situ bitumen,310203.93,Alberta,True,False
 2001-03-01,Barrels per day,NL,Light,140558.3229,Newfoundland and Labrador,False,False
 2001-03-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6297,7 +6297,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-03-01,Barrels per day,NS,Condensate,8958.549966,Nova Scotia,False,False
 2001-03-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-03-01,Barrels per day,Canada,Total,2227541.403,Canada,False,True
-2001-03-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-03-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-03-01,Barrels per day,AB,In situ bitumen,299448.03,Alberta,True,False
 2001-04-01,Barrels per day,NL,Light,140356.887,Newfoundland and Labrador,False,False
 2001-04-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6317,7 +6317,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-04-01,Barrels per day,NS,Condensate,8418.220098,Nova Scotia,False,False
 2001-04-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-04-01,Barrels per day,Canada,Total,2122684.542,Canada,False,True
-2001-04-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-04-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-04-01,Barrels per day,AB,In situ bitumen,316921.65,Alberta,True,False
 2001-05-01,Barrels per day,NL,Light,142463.2396,Newfoundland and Labrador,False,False
 2001-05-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6337,7 +6337,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-05-01,Barrels per day,NS,Condensate,9509.246304,Nova Scotia,False,False
 2001-05-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-05-01,Barrels per day,Canada,Total,2212191.05,Canada,False,True
-2001-05-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-05-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-05-01,Barrels per day,AB,In situ bitumen,321016.44,Alberta,True,False
 2001-06-01,Barrels per day,NL,Light,138301.4013,Newfoundland and Labrador,False,False
 2001-06-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6357,7 +6357,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-06-01,Barrels per day,NS,Condensate,9090.115404,Nova Scotia,False,False
 2001-06-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-06-01,Barrels per day,Canada,Total,2121729.203,Canada,False,True
-2001-06-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-06-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-06-01,Barrels per day,AB,In situ bitumen,305310.31,Alberta,True,False
 2001-07-01,Barrels per day,NL,Light,139859.4856,Newfoundland and Labrador,False,False
 2001-07-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6377,7 +6377,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-07-01,Barrels per day,NS,Condensate,9634.113037,Nova Scotia,False,False
 2001-07-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-07-01,Barrels per day,Canada,Total,2143644.376,Canada,False,True
-2001-07-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-07-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-07-01,Barrels per day,AB,In situ bitumen,296498.02,Alberta,True,False
 2001-08-01,Barrels per day,NL,Light,132332.5833,Newfoundland and Labrador,False,False
 2001-08-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6397,7 +6397,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-08-01,Barrels per day,NS,Condensate,11332.16628,Nova Scotia,False,False
 2001-08-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-08-01,Barrels per day,Canada,Total,2145244.822,Canada,False,True
-2001-08-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-08-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-08-01,Barrels per day,AB,In situ bitumen,292485.0,Alberta,True,False
 2001-09-01,Barrels per day,NL,Light,148220.2482,Newfoundland and Labrador,False,False
 2001-09-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6417,7 +6417,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-09-01,Barrels per day,NS,Condensate,10842.67173,Nova Scotia,False,False
 2001-09-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-09-01,Barrels per day,Canada,Total,2092857.872,Canada,False,True
-2001-09-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-09-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-09-01,Barrels per day,AB,In situ bitumen,297145.89,Alberta,True,False
 2001-10-01,Barrels per day,NL,Light,177351.9689,Newfoundland and Labrador,False,False
 2001-10-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6437,7 +6437,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-10-01,Barrels per day,NS,Condensate,10905.00162,Nova Scotia,False,False
 2001-10-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-10-01,Barrels per day,Canada,Total,2192089.272,Canada,False,True
-2001-10-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-10-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-10-01,Barrels per day,AB,In situ bitumen,289019.21,Alberta,True,False
 2001-11-01,Barrels per day,NL,Light,173961.0241,Newfoundland and Labrador,False,False
 2001-11-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6457,7 +6457,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-11-01,Barrels per day,NS,Condensate,11011.00565,Nova Scotia,False,False
 2001-11-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-11-01,Barrels per day,Canada,Total,2233391.218,Canada,False,True
-2001-11-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-11-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-11-01,Barrels per day,AB,In situ bitumen,283798.51,Alberta,True,False
 2001-12-01,Barrels per day,NL,Light,172794.8262,Newfoundland and Labrador,False,False
 2001-12-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6477,7 +6477,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2001-12-01,Barrels per day,NS,Condensate,11785.43159,Nova Scotia,False,False
 2001-12-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2001-12-01,Barrels per day,Canada,Total,2239025.971,Canada,False,True
-2001-12-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2001-12-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2001-12-01,Barrels per day,AB,In situ bitumen,273832.2891,Alberta,True,False
 2002-01-01,Barrels per day,NL,Light,190928.5022,Newfoundland and Labrador,False,False
 2002-01-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6497,7 +6497,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-01-01,Barrels per day,NS,Condensate,10755.79539,Nova Scotia,False,False
 2002-01-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-01-01,Barrels per day,Canada,Total,2211709.373,Canada,False,True
-2002-01-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-01-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-01-01,Barrels per day,AB,In situ bitumen,272593.6613,Alberta,True,False
 2002-02-01,Barrels per day,NL,Light,264780.5874,Newfoundland and Labrador,False,False
 2002-02-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6517,7 +6517,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-02-01,Barrels per day,NS,Condensate,10791.31551,Nova Scotia,False,False
 2002-02-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-02-01,Barrels per day,Canada,Total,2348276.024,Canada,False,True
-2002-02-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-02-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-02-01,Barrels per day,AB,In situ bitumen,285587.0614,Alberta,True,False
 2002-03-01,Barrels per day,NL,Light,268648.3144,Newfoundland and Labrador,False,False
 2002-03-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6537,7 +6537,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-03-01,Barrels per day,NS,Condensate,11246.97805,Nova Scotia,False,False
 2002-03-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-03-01,Barrels per day,Canada,Total,2303590.762,Canada,False,True
-2002-03-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-03-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-03-01,Barrels per day,AB,In situ bitumen,291336.2992,Alberta,True,False
 2002-04-01,Barrels per day,NL,Light,309627.9846,Newfoundland and Labrador,False,False
 2002-04-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6557,7 +6557,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-04-01,Barrels per day,NS,Condensate,10577.13734,Nova Scotia,False,False
 2002-04-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-04-01,Barrels per day,Canada,Total,2352340.463,Canada,False,True
-2002-04-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-04-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-04-01,Barrels per day,AB,In situ bitumen,293845.1212,Alberta,True,False
 2002-05-01,Barrels per day,NL,Light,304246.5535,Newfoundland and Labrador,False,False
 2002-05-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6577,7 +6577,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-05-01,Barrels per day,NS,Condensate,9366.094514,Nova Scotia,False,False
 2002-05-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-05-01,Barrels per day,Canada,Total,2268342.692,Canada,False,True
-2002-05-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-05-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-05-01,Barrels per day,AB,In situ bitumen,301837.4752,Alberta,True,False
 2002-06-01,Barrels per day,NL,Light,307573.5263,Newfoundland and Labrador,False,False
 2002-06-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6597,7 +6597,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-06-01,Barrels per day,NS,Condensate,10148.91308,Nova Scotia,False,False
 2002-06-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-06-01,Barrels per day,Canada,Total,2256438.92,Canada,False,True
-2002-06-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-06-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-06-01,Barrels per day,AB,In situ bitumen,306698.2695,Alberta,True,False
 2002-07-01,Barrels per day,NL,Light,319010.1343,Newfoundland and Labrador,False,False
 2002-07-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6617,7 +6617,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-07-01,Barrels per day,NS,Condensate,10830.6156,Nova Scotia,False,False
 2002-07-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-07-01,Barrels per day,Canada,Total,2349879.857,Canada,False,True
-2002-07-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-07-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-07-01,Barrels per day,AB,In situ bitumen,313167.0678,Alberta,True,False
 2002-08-01,Barrels per day,NL,Light,226968.0417,Newfoundland and Labrador,False,False
 2002-08-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6637,7 +6637,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-08-01,Barrels per day,NS,Condensate,11025.23622,Nova Scotia,False,False
 2002-08-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-08-01,Barrels per day,Canada,Total,2311399.755,Canada,False,True
-2002-08-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-08-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-08-01,Barrels per day,AB,In situ bitumen,315745.5458,Alberta,True,False
 2002-09-01,Barrels per day,NL,Light,207576.8182,Newfoundland and Labrador,False,False
 2002-09-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6657,7 +6657,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-09-01,Barrels per day,NS,Condensate,10797.57596,Nova Scotia,False,False
 2002-09-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-09-01,Barrels per day,Canada,Total,2298486.921,Canada,False,True
-2002-09-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-09-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-09-01,Barrels per day,AB,In situ bitumen,307169.8572,Alberta,True,False
 2002-10-01,Barrels per day,NL,Light,334674.1711,Newfoundland and Labrador,False,False
 2002-10-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6677,7 +6677,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-10-01,Barrels per day,NS,Condensate,9333.182628,Nova Scotia,False,False
 2002-10-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-10-01,Barrels per day,Canada,Total,2404509.698,Canada,False,True
-2002-10-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-10-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-10-01,Barrels per day,AB,In situ bitumen,318884.78,Alberta,True,False
 2002-11-01,Barrels per day,NL,Light,356942.3761,Newfoundland and Labrador,False,False
 2002-11-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6697,7 +6697,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-11-01,Barrels per day,NS,Condensate,12148.69838,Nova Scotia,False,False
 2002-11-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-11-01,Barrels per day,Canada,Total,2430009.375,Canada,False,True
-2002-11-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-11-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-11-01,Barrels per day,AB,In situ bitumen,315232.0343,Alberta,True,False
 2002-12-01,Barrels per day,NL,Light,338362.8345,Newfoundland and Labrador,False,False
 2002-12-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6717,7 +6717,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2002-12-01,Barrels per day,NS,Condensate,13084.4437,Nova Scotia,False,False
 2002-12-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2002-12-01,Barrels per day,Canada,Total,2445868.241,Canada,False,True
-2002-12-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2002-12-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2002-12-01,Barrels per day,AB,In situ bitumen,328870.3775,Alberta,True,False
 2003-01-01,Barrels per day,NL,Light,331218.2303,Newfoundland and Labrador,False,False
 2003-01-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6737,7 +6737,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-01-01,Barrels per day,NS,Condensate,10322.04875,Nova Scotia,False,False
 2003-01-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-01-01,Barrels per day,Canada,Total,2365886.078,Canada,False,True
-2003-01-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-01-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-01-01,Barrels per day,AB,In situ bitumen,336245.6757,Alberta,True,False
 2003-02-01,Barrels per day,NL,Light,286298.6671,Newfoundland and Labrador,False,False
 2003-02-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6757,7 +6757,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-02-01,Barrels per day,NS,Condensate,8664.07595,Nova Scotia,False,False
 2003-02-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-02-01,Barrels per day,Canada,Total,2345525.08,Canada,False,True
-2003-02-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-02-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-02-01,Barrels per day,AB,In situ bitumen,340336.2359,Alberta,True,False
 2003-03-01,Barrels per day,NL,Light,364758.6903,Newfoundland and Labrador,False,False
 2003-03-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6777,7 +6777,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-03-01,Barrels per day,NS,Condensate,9553.536641,Nova Scotia,False,False
 2003-03-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-03-01,Barrels per day,Canada,Total,2362942.264,Canada,False,True
-2003-03-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-03-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-03-01,Barrels per day,AB,In situ bitumen,335013.598,Alberta,True,False
 2003-04-01,Barrels per day,NL,Light,329038.3074,Newfoundland and Labrador,False,False
 2003-04-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6797,7 +6797,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-04-01,Barrels per day,NS,Condensate,10470.22332,Nova Scotia,False,False
 2003-04-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-04-01,Barrels per day,Canada,Total,2332329.221,Canada,False,True
-2003-04-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-04-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-04-01,Barrels per day,AB,In situ bitumen,348517.8824,Alberta,True,False
 2003-05-01,Barrels per day,NL,Light,346503.8646,Newfoundland and Labrador,False,False
 2003-05-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6817,7 +6817,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-05-01,Barrels per day,NS,Condensate,10494.49275,Nova Scotia,False,False
 2003-05-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-05-01,Barrels per day,Canada,Total,2415824.997,Canada,False,True
-2003-05-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-05-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-05-01,Barrels per day,AB,In situ bitumen,353908.8209,Alberta,True,False
 2003-06-01,Barrels per day,NL,Light,393611.7005,Newfoundland and Labrador,False,False
 2003-06-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6837,7 +6837,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-06-01,Barrels per day,NS,Condensate,9803.59677,Nova Scotia,False,False
 2003-06-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-06-01,Barrels per day,Canada,Total,2509346.027,Canada,False,True
-2003-06-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-06-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-06-01,Barrels per day,AB,In situ bitumen,353857.7068,Alberta,True,False
 2003-07-01,Barrels per day,NL,Light,365358.4532,Newfoundland and Labrador,False,False
 2003-07-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6857,7 +6857,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-07-01,Barrels per day,NS,Condensate,9796.241762,Nova Scotia,False,False
 2003-07-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-07-01,Barrels per day,Canada,Total,2590584.167,Canada,False,True
-2003-07-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-07-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-07-01,Barrels per day,AB,In situ bitumen,357739.0426,Alberta,True,False
 2003-08-01,Barrels per day,NL,Light,283117.0863,Newfoundland and Labrador,False,False
 2003-08-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6877,7 +6877,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-08-01,Barrels per day,NS,Condensate,8596.350819,Nova Scotia,False,False
 2003-08-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-08-01,Barrels per day,Canada,Total,2470333.437,Canada,False,True
-2003-08-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-08-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-08-01,Barrels per day,AB,In situ bitumen,354370.8004,Alberta,True,False
 2003-09-01,Barrels per day,NL,Light,324602.9501,Newfoundland and Labrador,False,False
 2003-09-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6897,7 +6897,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-09-01,Barrels per day,NS,Condensate,8843.35397,Nova Scotia,False,False
 2003-09-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-09-01,Barrels per day,Canada,Total,2488254.986,Canada,False,True
-2003-09-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-09-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-09-01,Barrels per day,AB,In situ bitumen,354484.8198,Alberta,True,False
 2003-10-01,Barrels per day,NL,Light,344780.2565,Newfoundland and Labrador,False,False
 2003-10-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6917,7 +6917,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-10-01,Barrels per day,NS,Condensate,8671.686391,Nova Scotia,False,False
 2003-10-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-10-01,Barrels per day,Canada,Total,2531100.29,Canada,False,True
-2003-10-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-10-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-10-01,Barrels per day,AB,In situ bitumen,361436.9445,Alberta,True,False
 2003-11-01,Barrels per day,NL,Light,346334.4188,Newfoundland and Labrador,False,False
 2003-11-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6937,7 +6937,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-11-01,Barrels per day,NS,Condensate,8667.952414,Nova Scotia,False,False
 2003-11-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-11-01,Barrels per day,Canada,Total,2529727.287,Canada,False,True
-2003-11-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-11-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-11-01,Barrels per day,AB,In situ bitumen,364159.2051,Alberta,True,False
 2003-12-01,Barrels per day,NL,Light,323584.4421,Newfoundland and Labrador,False,False
 2003-12-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6957,7 +6957,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2003-12-01,Barrels per day,NS,Condensate,9610.692662,Nova Scotia,False,False
 2003-12-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2003-12-01,Barrels per day,Canada,Total,2615802.146,Canada,False,True
-2003-12-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2003-12-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2003-12-01,Barrels per day,AB,In situ bitumen,355739.3908,Alberta,True,False
 2004-01-01,Barrels per day,NL,Light,313995.9464,Newfoundland and Labrador,False,False
 2004-01-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6977,7 +6977,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-01-01,Barrels per day,NS,Condensate,9163.325565,Nova Scotia,False,False
 2004-01-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-01-01,Barrels per day,Canada,Total,2520862.971,Canada,False,True
-2004-01-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-01-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-01-01,Barrels per day,AB,In situ bitumen,353943.2019,Alberta,True,False
 2004-02-01,Barrels per day,NL,Light,366153.3328,Newfoundland and Labrador,False,False
 2004-02-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -6997,7 +6997,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-02-01,Barrels per day,NS,Condensate,8829.339283,Nova Scotia,False,False
 2004-02-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-02-01,Barrels per day,Canada,Total,2642212.883,Canada,False,True
-2004-02-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-02-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-02-01,Barrels per day,AB,In situ bitumen,365822.9101,Alberta,True,False
 2004-03-01,Barrels per day,NL,Light,327922.7809,Newfoundland and Labrador,False,False
 2004-03-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7017,7 +7017,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-03-01,Barrels per day,NS,Condensate,9122.523023,Nova Scotia,False,False
 2004-03-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-03-01,Barrels per day,Canada,Total,2586109.096,Canada,False,True
-2004-03-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-03-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-03-01,Barrels per day,AB,In situ bitumen,366955.3502,Alberta,True,False
 2004-04-01,Barrels per day,NL,Light,311646.3814,Newfoundland and Labrador,False,False
 2004-04-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7037,7 +7037,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-04-01,Barrels per day,NS,Condensate,8520.16308,Nova Scotia,False,False
 2004-04-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-04-01,Barrels per day,Canada,Total,2469674.12,Canada,False,True
-2004-04-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-04-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-04-01,Barrels per day,AB,In situ bitumen,359903.107,Alberta,True,False
 2004-05-01,Barrels per day,NL,Light,341494.7491,Newfoundland and Labrador,False,False
 2004-05-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7057,7 +7057,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-05-01,Barrels per day,NS,Condensate,8008.254519,Nova Scotia,False,False
 2004-05-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-05-01,Barrels per day,Canada,Total,2561570.374,Canada,False,True
-2004-05-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-05-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-05-01,Barrels per day,AB,In situ bitumen,375474.8197,Alberta,True,False
 2004-06-01,Barrels per day,NL,Light,369756.7953,Newfoundland and Labrador,False,False
 2004-06-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7077,7 +7077,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-06-01,Barrels per day,NS,Condensate,7956.135748,Nova Scotia,False,False
 2004-06-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-06-01,Barrels per day,Canada,Total,2548201.476,Canada,False,True
-2004-06-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-06-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-06-01,Barrels per day,AB,In situ bitumen,389026.2331,Alberta,True,False
 2004-07-01,Barrels per day,NL,Light,344077.0163,Newfoundland and Labrador,False,False
 2004-07-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7097,7 +7097,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-07-01,Barrels per day,NS,Condensate,7091.445155,Nova Scotia,False,False
 2004-07-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-07-01,Barrels per day,Canada,Total,2554560.189,Canada,False,True
-2004-07-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-07-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-07-01,Barrels per day,AB,In situ bitumen,389679.7235,Alberta,True,False
 2004-08-01,Barrels per day,NL,Light,269777.2321,Newfoundland and Labrador,False,False
 2004-08-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7117,7 +7117,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-08-01,Barrels per day,NS,Condensate,7470.598357,Nova Scotia,False,False
 2004-08-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-08-01,Barrels per day,Canada,Total,2585483.443,Canada,False,True
-2004-08-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-08-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-08-01,Barrels per day,AB,In situ bitumen,388724.7886,Alberta,True,False
 2004-09-01,Barrels per day,NL,Light,271281.5899,Newfoundland and Labrador,False,False
 2004-09-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7137,7 +7137,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-09-01,Barrels per day,NS,Condensate,7500.712296,Nova Scotia,False,False
 2004-09-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-09-01,Barrels per day,Canada,Total,2524517.381,Canada,False,True
-2004-09-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-09-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-09-01,Barrels per day,AB,In situ bitumen,423991.9576,Alberta,True,False
 2004-10-01,Barrels per day,NL,Light,309174.5103,Newfoundland and Labrador,False,False
 2004-10-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7157,7 +7157,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-10-01,Barrels per day,NS,Condensate,6662.927168,Nova Scotia,False,False
 2004-10-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-10-01,Barrels per day,Canada,Total,2500727.962,Canada,False,True
-2004-10-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-10-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-10-01,Barrels per day,AB,In situ bitumen,434758.3842,Alberta,True,False
 2004-11-01,Barrels per day,NL,Light,298710.5691,Newfoundland and Labrador,False,False
 2004-11-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7177,7 +7177,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-11-01,Barrels per day,NS,Condensate,6442.726004,Nova Scotia,False,False
 2004-11-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-11-01,Barrels per day,Canada,Total,2561944.605,Canada,False,True
-2004-11-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-11-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-11-01,Barrels per day,AB,In situ bitumen,426428.0543,Alberta,True,False
 2004-12-01,Barrels per day,NL,Light,242588.8614,Newfoundland and Labrador,False,False
 2004-12-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7197,7 +7197,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2004-12-01,Barrels per day,NS,Condensate,8774.595635,Nova Scotia,False,False
 2004-12-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2004-12-01,Barrels per day,Canada,Total,2448480.298,Canada,False,True
-2004-12-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2004-12-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2004-12-01,Barrels per day,AB,In situ bitumen,417523.91,Alberta,True,False
 2005-01-01,Barrels per day,NL,Light,348611.7592,Newfoundland and Labrador,False,False
 2005-01-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7217,7 +7217,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-01-01,Barrels per day,NS,Condensate,9698.364358,Nova Scotia,False,False
 2005-01-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-01-01,Barrels per day,Canada,Total,2373826.012,Canada,False,True
-2005-01-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-01-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-01-01,Barrels per day,AB,In situ bitumen,423983.74,Alberta,True,False
 2005-02-01,Barrels per day,NL,Light,319694.3602,Newfoundland and Labrador,False,False
 2005-02-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7237,7 +7237,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-02-01,Barrels per day,NS,Condensate,11584.71089,Nova Scotia,False,False
 2005-02-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-02-01,Barrels per day,Canada,Total,2432814.468,Canada,False,True
-2005-02-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-02-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-02-01,Barrels per day,AB,In situ bitumen,428814.46,Alberta,True,False
 2005-03-01,Barrels per day,NL,Light,273126.652,Newfoundland and Labrador,False,False
 2005-03-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7257,7 +7257,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-03-01,Barrels per day,NS,Condensate,11323.03999,Nova Scotia,False,False
 2005-03-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-03-01,Barrels per day,Canada,Total,2352803.411,Canada,False,True
-2005-03-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-03-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-03-01,Barrels per day,AB,In situ bitumen,411755.98,Alberta,True,False
 2005-04-01,Barrels per day,NL,Light,307855.0996,Newfoundland and Labrador,False,False
 2005-04-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7277,7 +7277,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-04-01,Barrels per day,NS,Condensate,11701.77455,Nova Scotia,False,False
 2005-04-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-04-01,Barrels per day,Canada,Total,2409884.916,Canada,False,True
-2005-04-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-04-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-04-01,Barrels per day,AB,In situ bitumen,416718.79,Alberta,True,False
 2005-05-01,Barrels per day,NL,Light,326638.0386,Newfoundland and Labrador,False,False
 2005-05-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7297,7 +7297,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-05-01,Barrels per day,NS,Condensate,10634.57065,Nova Scotia,False,False
 2005-05-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-05-01,Barrels per day,Canada,Total,2458870.439,Canada,False,True
-2005-05-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-05-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-05-01,Barrels per day,AB,In situ bitumen,420964.54,Alberta,True,False
 2005-06-01,Barrels per day,NL,Light,296636.193,Newfoundland and Labrador,False,False
 2005-06-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7317,7 +7317,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-06-01,Barrels per day,NS,Condensate,12216.36405,Nova Scotia,False,False
 2005-06-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-06-01,Barrels per day,Canada,Total,2435412.384,Canada,False,True
-2005-06-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-06-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-06-01,Barrels per day,AB,In situ bitumen,443941.91,Alberta,True,False
 2005-07-01,Barrels per day,NL,Light,313682.4708,Newfoundland and Labrador,False,False
 2005-07-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7337,7 +7337,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-07-01,Barrels per day,NS,Condensate,13151.66745,Nova Scotia,False,False
 2005-07-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-07-01,Barrels per day,Canada,Total,2446833.263,Canada,False,True
-2005-07-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-07-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-07-01,Barrels per day,AB,In situ bitumen,443312.91,Alberta,True,False
 2005-08-01,Barrels per day,NL,Light,290544.3256,Newfoundland and Labrador,False,False
 2005-08-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7357,7 +7357,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-08-01,Barrels per day,NS,Condensate,15147.40071,Nova Scotia,False,False
 2005-08-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-08-01,Barrels per day,Canada,Total,2476117.395,Canada,False,True
-2005-08-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-08-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-08-01,Barrels per day,AB,In situ bitumen,435418.96,Alberta,True,False
 2005-09-01,Barrels per day,NL,Light,194636.1837,Newfoundland and Labrador,False,False
 2005-09-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7377,7 +7377,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-09-01,Barrels per day,NS,Condensate,14864.28599,Nova Scotia,False,False
 2005-09-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-09-01,Barrels per day,Canada,Total,2387892.505,Canada,False,True
-2005-09-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-09-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-09-01,Barrels per day,AB,In situ bitumen,456201.12,Alberta,True,False
 2005-10-01,Barrels per day,NL,Light,267359.3112,Newfoundland and Labrador,False,False
 2005-10-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7397,7 +7397,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-10-01,Barrels per day,NS,Condensate,14739.57819,Nova Scotia,False,False
 2005-10-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-10-01,Barrels per day,Canada,Total,2564263.788,Canada,False,True
-2005-10-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-10-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-10-01,Barrels per day,AB,In situ bitumen,474190.52,Alberta,True,False
 2005-11-01,Barrels per day,NL,Light,344284.1536,Newfoundland and Labrador,False,False
 2005-11-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7417,7 +7417,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-11-01,Barrels per day,NS,Condensate,14970.66747,Nova Scotia,False,False
 2005-11-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-11-01,Barrels per day,Canada,Total,2701587.956,Canada,False,True
-2005-11-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-11-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-11-01,Barrels per day,AB,In situ bitumen,485499.94,Alberta,True,False
 2005-12-01,Barrels per day,NL,Light,374082.0,Newfoundland and Labrador,False,False
 2005-12-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7437,7 +7437,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2005-12-01,Barrels per day,NS,Condensate,14981.1268,Nova Scotia,False,False
 2005-12-01,Barrels per day,SK,Condensate,534.633,Saskatchewan,False,False
 2005-12-01,Barrels per day,Canada,Total,2771489.081,Canada,False,True
-2005-12-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2005-12-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2005-12-01,Barrels per day,AB,In situ bitumen,472328.051,Alberta,True,False
 2006-01-01,Barrels per day,NL,Light,307404.8446,Newfoundland and Labrador,False,False
 2006-01-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7457,7 +7457,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-01-01,Barrels per day,NS,Condensate,14841.3715,Nova Scotia,False,False
 2006-01-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-01-01,Barrels per day,Canada,Total,2680765.694,Canada,False,True
-2006-01-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-01-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-01-01,Barrels per day,AB,In situ bitumen,465736.131,Alberta,True,False
 2006-02-01,Barrels per day,NL,Light,309349.661,Newfoundland and Labrador,False,False
 2006-02-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7477,7 +7477,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-02-01,Barrels per day,NS,Condensate,14649.07898,Nova Scotia,False,False
 2006-02-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-02-01,Barrels per day,Canada,Total,2584596.96,Canada,False,True
-2006-02-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-02-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-02-01,Barrels per day,AB,In situ bitumen,477543.09,Alberta,True,False
 2006-03-01,Barrels per day,NL,Light,337965.5626,Newfoundland and Labrador,False,False
 2006-03-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7497,7 +7497,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-03-01,Barrels per day,NS,Condensate,11680.5441,Nova Scotia,False,False
 2006-03-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-03-01,Barrels per day,Canada,Total,2529418.561,Canada,False,True
-2006-03-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-03-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-03-01,Barrels per day,AB,In situ bitumen,487583.188,Alberta,True,False
 2006-04-01,Barrels per day,NL,Light,298981.0305,Newfoundland and Labrador,False,False
 2006-04-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7517,7 +7517,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-04-01,Barrels per day,NS,Condensate,9951.19741,Nova Scotia,False,False
 2006-04-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-04-01,Barrels per day,Canada,Total,2611657.256,Canada,False,True
-2006-04-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-04-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-04-01,Barrels per day,AB,In situ bitumen,477190.85,Alberta,True,False
 2006-05-01,Barrels per day,NL,Light,262734.4821,Newfoundland and Labrador,False,False
 2006-05-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7537,7 +7537,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-05-01,Barrels per day,NS,Condensate,10096.75217,Nova Scotia,False,False
 2006-05-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-05-01,Barrels per day,Canada,Total,2453130.671,Canada,False,True
-2006-05-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-05-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-05-01,Barrels per day,AB,In situ bitumen,511678.92,Alberta,True,False
 2006-06-01,Barrels per day,NL,Light,275177.2824,Newfoundland and Labrador,False,False
 2006-06-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7557,7 +7557,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-06-01,Barrels per day,NS,Condensate,10778.15935,Nova Scotia,False,False
 2006-06-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-06-01,Barrels per day,Canada,Total,2422425.545,Canada,False,True
-2006-06-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-06-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-06-01,Barrels per day,AB,In situ bitumen,509469.243,Alberta,True,False
 2006-07-01,Barrels per day,NL,Light,298882.1656,Newfoundland and Labrador,False,False
 2006-07-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7577,7 +7577,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-07-01,Barrels per day,NS,Condensate,14593.39106,Nova Scotia,False,False
 2006-07-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-07-01,Barrels per day,Canada,Total,2572998.945,Canada,False,True
-2006-07-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-07-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-07-01,Barrels per day,AB,In situ bitumen,500217.282,Alberta,True,False
 2006-08-01,Barrels per day,NL,Light,242219.3864,Newfoundland and Labrador,False,False
 2006-08-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7597,7 +7597,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-08-01,Barrels per day,NS,Condensate,13725.50011,Nova Scotia,False,False
 2006-08-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-08-01,Barrels per day,Canada,Total,2639241.485,Canada,False,True
-2006-08-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-08-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-08-01,Barrels per day,AB,In situ bitumen,508165.326,Alberta,True,False
 2006-09-01,Barrels per day,NL,Light,276159.5395,Newfoundland and Labrador,False,False
 2006-09-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7617,7 +7617,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-09-01,Barrels per day,NS,Condensate,10779.7318,Nova Scotia,False,False
 2006-09-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-09-01,Barrels per day,Canada,Total,2684549.804,Canada,False,True
-2006-09-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-09-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-09-01,Barrels per day,AB,In situ bitumen,489504.154,Alberta,True,False
 2006-10-01,Barrels per day,NL,Light,279150.6573,Newfoundland and Labrador,False,False
 2006-10-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7637,7 +7637,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-10-01,Barrels per day,NS,Condensate,12893.42044,Nova Scotia,False,False
 2006-10-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-10-01,Barrels per day,Canada,Total,2736271.907,Canada,False,True
-2006-10-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-10-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-10-01,Barrels per day,AB,In situ bitumen,516172.496,Alberta,True,False
 2006-11-01,Barrels per day,NL,Light,344015.7888,Newfoundland and Labrador,False,False
 2006-11-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7657,7 +7657,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-11-01,Barrels per day,NS,Condensate,10458.51171,Nova Scotia,False,False
 2006-11-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-11-01,Barrels per day,Canada,Total,2756591.32,Canada,False,True
-2006-11-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-11-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-11-01,Barrels per day,AB,In situ bitumen,508045.187,Alberta,True,False
 2006-12-01,Barrels per day,NL,Light,411992.4506,Newfoundland and Labrador,False,False
 2006-12-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7677,7 +7677,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2006-12-01,Barrels per day,NS,Condensate,9974.547447,Nova Scotia,False,False
 2006-12-01,Barrels per day,SK,Condensate,628.98,Saskatchewan,False,False
 2006-12-01,Barrels per day,Canada,Total,2804178.348,Canada,False,True
-2006-12-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2006-12-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2006-12-01,Barrels per day,AB,In situ bitumen,499089.485,Alberta,True,False
 2007-01-01,Barrels per day,NL,Light,353720.0913,Newfoundland and Labrador,False,False
 2007-01-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7697,7 +7697,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-01-01,Barrels per day,NS,Condensate,11051.3815,Nova Scotia,False,False
 2007-01-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-01-01,Barrels per day,Canada,Total,2653651.418,Canada,False,True
-2007-01-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-01-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-01-01,Barrels per day,AB,In situ bitumen,504463.032,Alberta,True,False
 2007-02-01,Barrels per day,NL,Light,322389.7642,Newfoundland and Labrador,False,False
 2007-02-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7717,7 +7717,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-02-01,Barrels per day,NS,Condensate,11458.30837,Nova Scotia,False,False
 2007-02-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-02-01,Barrels per day,Canada,Total,2708001.287,Canada,False,True
-2007-02-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-02-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-02-01,Barrels per day,AB,In situ bitumen,513425.024,Alberta,True,False
 2007-03-01,Barrels per day,NL,Light,385589.6963,Newfoundland and Labrador,False,False
 2007-03-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7737,7 +7737,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-03-01,Barrels per day,NS,Condensate,11458.23011,Nova Scotia,False,False
 2007-03-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-03-01,Barrels per day,Canada,Total,2848673.547,Canada,False,True
-2007-03-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-03-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-03-01,Barrels per day,AB,In situ bitumen,501684.11,Alberta,True,False
 2007-04-01,Barrels per day,NL,Light,428057.5805,Newfoundland and Labrador,False,False
 2007-04-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7757,7 +7757,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-04-01,Barrels per day,NS,Condensate,12559.34684,Nova Scotia,False,False
 2007-04-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-04-01,Barrels per day,Canada,Total,2738352.174,Canada,False,True
-2007-04-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-04-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-04-01,Barrels per day,AB,In situ bitumen,516768.788,Alberta,True,False
 2007-05-01,Barrels per day,NL,Light,426679.7423,Newfoundland and Labrador,False,False
 2007-05-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7777,7 +7777,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-05-01,Barrels per day,NS,Condensate,13786.59233,Nova Scotia,False,False
 2007-05-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-05-01,Barrels per day,Canada,Total,2683343.791,Canada,False,True
-2007-05-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-05-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-05-01,Barrels per day,AB,In situ bitumen,534022.258,Alberta,True,False
 2007-06-01,Barrels per day,NL,Light,377003.0642,Newfoundland and Labrador,False,False
 2007-06-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7797,7 +7797,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-06-01,Barrels per day,NS,Condensate,12262.76181,Nova Scotia,False,False
 2007-06-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-06-01,Barrels per day,Canada,Total,2606833.82,Canada,False,True
-2007-06-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-06-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-06-01,Barrels per day,AB,In situ bitumen,539895.86,Alberta,True,False
 2007-07-01,Barrels per day,NL,Light,361714.0213,Newfoundland and Labrador,False,False
 2007-07-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7817,7 +7817,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-07-01,Barrels per day,NS,Condensate,11506.29635,Nova Scotia,False,False
 2007-07-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-07-01,Barrels per day,Canada,Total,2706536.99,Canada,False,True
-2007-07-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-07-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-07-01,Barrels per day,AB,In situ bitumen,562591.438,Alberta,True,False
 2007-08-01,Barrels per day,NL,Light,408202.3389,Newfoundland and Labrador,False,False
 2007-08-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7837,7 +7837,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-08-01,Barrels per day,NS,Condensate,13045.41041,Nova Scotia,False,False
 2007-08-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-08-01,Barrels per day,Canada,Total,2931321.254,Canada,False,True
-2007-08-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-08-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-08-01,Barrels per day,AB,In situ bitumen,560508.819,Alberta,True,False
 2007-09-01,Barrels per day,NL,Light,364060.5428,Newfoundland and Labrador,False,False
 2007-09-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7857,7 +7857,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-09-01,Barrels per day,NS,Condensate,13323.78817,Nova Scotia,False,False
 2007-09-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-09-01,Barrels per day,Canada,Total,2794709.036,Canada,False,True
-2007-09-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-09-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-09-01,Barrels per day,AB,In situ bitumen,562589.551,Alberta,True,False
 2007-10-01,Barrels per day,NL,Light,340583.5396,Newfoundland and Labrador,False,False
 2007-10-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7877,7 +7877,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-10-01,Barrels per day,NS,Condensate,9402.865496,Nova Scotia,False,False
 2007-10-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-10-01,Barrels per day,Canada,Total,2762889.394,Canada,False,True
-2007-10-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-10-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-10-01,Barrels per day,AB,In situ bitumen,576069.65,Alberta,True,False
 2007-11-01,Barrels per day,NL,Light,350614.8373,Newfoundland and Labrador,False,False
 2007-11-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
@@ -7897,7 +7897,7 @@ date,unit,region,type,value,province,is_raw_bitumen,is_total_row
 2007-11-01,Barrels per day,NS,Condensate,11116.65542,Nova Scotia,False,False
 2007-11-01,Barrels per day,SK,Condensate,566.082,Saskatchewan,False,False
 2007-11-01,Barrels per day,Canada,Total,2758047.831,Canada,False,True
-2007-11-01,Barrels per day,AB,Mined bitumen,0.0,Alberta,True,False
+2007-11-01,Barrels per day,AB,Mined bitumen,,Alberta,True,False
 2007-11-01,Barrels per day,AB,In situ bitumen,559138.857,Alberta,True,False
 2007-12-01,Barrels per day,NL,Light,299649.3183,Newfoundland and Labrador,False,False
 2007-12-01,Barrels per day,NL,Heavy,0.0,Newfoundland and Labrador,False,False
