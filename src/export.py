@@ -1,8 +1,4 @@
-"""Create the SQL views and export each one as a CSV for Tableau Public.
-
-Tableau Public can't read SQLite directly, so each view becomes a CSV in
-data/processed/tableau/. Run after clean.py:  uv run python src/export.py
-"""
+"""Build the SQL views and export them as CSVs for Tableau Public."""
 from pathlib import Path
 import sqlite3
 
