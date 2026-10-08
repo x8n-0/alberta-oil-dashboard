@@ -5,3 +5,9 @@ requires-python = ">=3.14"
 dependencies = [
     "pandas>=3.0.6",
 ]
+
+[dependency-groups]
+dev = [
+    "databricks-sdk>=0.149.0",
+    "pyspark>=4.2.0",
+]

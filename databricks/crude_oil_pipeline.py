@@ -4,6 +4,7 @@
 # MAGIC CER estimated crude oil production by province (Open Government Licence - Canada).
 
 # COMMAND ----------
+from databricks.sdk.runtime import spark, display
 
 RAW_PATH = "/Volumes/workspace/default/raw/crude-oil-production-by-province.csv"
 SCHEMA = "workspace.default"
