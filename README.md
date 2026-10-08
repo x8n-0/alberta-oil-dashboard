@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard of Canada's crude oil production by province and crude type (2000-2024). The data is cleaned and modelled in Python (Pandas) and SQL (SQLite).
 
-**Dashboard:** _Tableau Public link (add after publishing)_
+**Dashboard:** https://public.tableau.com/app/profile/samuel.yoma/viz/Productionovertime/Dashboard1
 
 ## Data
 Canada Energy Regulator, *Estimated Crude Oil Production by Province*, Open Government Licence - Canada.
