@@ -3,11 +3,14 @@ name = "alberta-oil-dashboard"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
+    "anthropic>=2.25.0",
     "pandas>=3.0.6",
+    "pydantic>=2.14.4",
 ]
 
 [dependency-groups]
 dev = [
     "databricks-sdk>=0.149.0",
     "pyspark>=4.2.0",
+    "pytest>=9.2.0",
 ]

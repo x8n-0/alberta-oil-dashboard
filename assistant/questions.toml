@@ -1,0 +1,447 @@
+[[question]]
+id = "alberta-avg-2020"
+category = "lookup"
+split = "dev"
+text = "What was Alberta's average daily crude production in 2020?"
+gold_sql = """
+SELECT avg_bbl_per_day FROM v_annual_by_province
+WHERE province = 'Alberta' AND year = 2020
+"""
+
+[[question]]
+id = "bc-avg-2018"
+category = "lookup"
+split = "dev"
+text = "What was British Columbia's average daily crude production in 2018?"
+gold_sql = """
+SELECT avg_bbl_per_day FROM v_annual_by_province
+WHERE province = 'British Columbia' AND year = 2018
+"""
+
+[[question]]
+id = "manitoba-avg-2012"
+category = "lookup"
+split = "dev"
+text = "What was Manitoba's average daily crude production in 2012?"
+gold_sql = """
+SELECT avg_bbl_per_day FROM v_annual_by_province
+WHERE province = 'Manitoba' AND year = 2012
+"""
+
+[[question]]
+id = "alberta-month-2016-05"
+category = "lookup"
+split = "dev"
+text = "How many barrels per day did Alberta produce in May 2016?"
+gold_sql = """
+SELECT ROUND(SUM(bbl_per_day), 1) FROM v_monthly_by_province
+WHERE province = 'Alberta' AND date = '2016-05-01'
+"""
+
+[[question]]
+id = "sask-month-2020-04"
+category = "lookup"
+split = "dev"
+text = "How many barrels per day did Saskatchewan produce in April 2020?"
+gold_sql = """
+SELECT ROUND(SUM(bbl_per_day), 1) FROM v_monthly_by_province
+WHERE province = 'Saskatchewan' AND date = '2020-04-01'
+"""
+
+[[question]]
+id = "ontario-avg-2000"
+category = "lookup"
+split = "test"
+text = "What was Ontario's average daily crude production in 2000?"
+gold_sql = """
+SELECT avg_bbl_per_day FROM v_annual_by_province
+WHERE province = 'Ontario' AND year = 2000
+"""
+
+[[question]]
+id = "third-avg-2016"
+category = "ranking"
+split = "dev"
+text = "Which province had the third highest daily average crude production in 2016?"
+gold_sql = """
+SELECT province, avg_bbl_per_day
+FROM v_annual_by_province
+WHERE year = 2016
+ORDER BY avg_bbl_per_day DESC
+LIMIT 1
+OFFSET 2
+"""
+
+[[question]]
+id = "top3-2024"
+category = "ranking"
+split = "dev"
+text = "Which three provinces had the highest average daily crude production in 2024?"
+gold_sql = """
+SELECT province, avg_bbl_per_day
+FROM v_annual_by_province
+WHERE year = 2024
+ORDER BY avg_bbl_per_day DESC
+LIMIT 3
+"""
+
+[[question]]
+id = "lowest-2010"
+category = "ranking"
+split = "dev"
+text = "Which province had the lowest average daily crude production in 2010?"
+gold_sql = """
+SELECT province, avg_bbl_per_day
+FROM v_annual_by_province
+WHERE year = 2010 AND avg_bbl_per_day > 0
+ORDER BY avg_bbl_per_day ASC
+LIMIT 1
+"""
+
+[[question]]
+id = "sask-best-year"
+category = "ranking"
+split = "test"
+text = "In which year was Saskatchewan's average daily crude production highest?"
+gold_sql = """
+SELECT year, avg_bbl_per_day
+FROM v_annual_by_province
+WHERE province = 'Saskatchewan'
+ORDER BY avg_bbl_per_day DESC
+LIMIT 1
+"""
+
+[[question]]
+id = "second-avg-2003"
+category = "ranking"
+split = "test"
+text = "Which province was the second largest crude producer in 2003?"
+gold_sql = """
+SELECT province, avg_bbl_per_day
+FROM v_annual_by_province
+WHERE year = 2003
+ORDER BY avg_bbl_per_day DESC
+LIMIT 1
+OFFSET 1
+"""
+
+[[question]]
+id = "yoy-sask-2014-2015"
+category = "yoy"
+split = "dev"
+text = "By what percentage did Saskatchewan's crude production change from 2014 to 2015?"
+gold_sql = """
+SELECT yoy_change_pct FROM v_annual_by_province
+WHERE province = 'Saskatchewan' AND year = 2015
+"""
+
+[[question]]
+id = "yoy-alberta-biggest-fall"
+category = "yoy"
+split = "dev"
+text = "In which year did Alberta's average daily production have its biggest single-year percentage fall?"
+gold_sql = """
+SELECT year, yoy_change_pct
+FROM v_annual_by_province
+WHERE province = 'Alberta' AND yoy_change_pct IS NOT NULL
+ORDER BY yoy_change_pct ASC
+LIMIT 1
+"""
+
+[[question]]
+id = "yoy-biggest-rise-2015"
+category = "yoy"
+split = "dev"
+text = "Which province's production rose the most, in percentage terms, from 2014 to 2015?"
+gold_sql = """
+SELECT province, yoy_change_pct
+FROM v_annual_by_province
+WHERE year = 2015 AND yoy_change_pct IS NOT NULL
+ORDER BY yoy_change_pct DESC
+LIMIT 1
+"""
+
+[[question]]
+id = "yoy-nfl-biggest-fall"
+category = "yoy"
+split = "test"
+text = "In which year did Newfoundland and Labrador's production fall the most, in percentage terms, from the year before?"
+gold_sql = """
+SELECT year, yoy_change_pct
+FROM v_annual_by_province
+WHERE province = 'Newfoundland and Labrador' AND yoy_change_pct IS NOT NULL
+ORDER BY yoy_change_pct ASC
+LIMIT 1
+"""
+
+[[question]]
+id = "yoy-bc-2023-2024"
+category = "yoy"
+split = "test"
+text = "By what percentage did British Columbia's crude production rise from 2023 to 2024?"
+gold_sql = """
+SELECT yoy_change_pct FROM v_annual_by_province
+WHERE province = 'British Columbia' AND year = 2024
+"""
+
+[[question]]
+id = "nfl-share-2024"
+category = "share"
+split = "dev"
+text = "What was Newfoundland and Labrador's percentage share of the 2024 total?"
+gold_sql = """
+SELECT share_pct
+FROM (
+    SELECT province,
+        ROUND(100.0 * avg_bbl_per_day / SUM(avg_bbl_per_day) OVER (), 2) AS share_pct
+    FROM v_annual_by_province
+    WHERE year = 2024
+)
+WHERE province = 'Newfoundland and Labrador'
+"""
+
+[[question]]
+id = "sask-share-2010"
+category = "share"
+split = "dev"
+text = "What percentage of Canada's crude production came from Saskatchewan in 2010?"
+gold_sql = """
+SELECT share_pct
+FROM (
+    SELECT province,
+        ROUND(100.0 * avg_bbl_per_day / SUM(avg_bbl_per_day) OVER (), 2) AS share_pct
+    FROM v_annual_by_province
+    WHERE year = 2010
+)
+WHERE province = 'Saskatchewan'
+"""
+
+[[question]]
+id = "alberta-share-2005"
+category = "share"
+split = "dev"
+text = "What percentage of Canada's crude production came from Alberta in 2005?"
+gold_sql = """
+SELECT share_pct
+FROM (
+    SELECT province,
+        ROUND(100.0 * avg_bbl_per_day / SUM(avg_bbl_per_day) OVER (), 2) AS share_pct
+    FROM v_annual_by_province
+    WHERE year = 2005
+)
+WHERE province = 'Alberta'
+"""
+
+[[question]]
+id = "bc-share-2018"
+category = "share"
+split = "test"
+text = "What was British Columbia's percentage share of national crude production in 2018?"
+gold_sql = """
+SELECT share_pct
+FROM (
+    SELECT province,
+        ROUND(100.0 * avg_bbl_per_day / SUM(avg_bbl_per_day) OVER (), 2) AS share_pct
+    FROM v_annual_by_province
+    WHERE year = 2018
+)
+WHERE province = 'British Columbia'
+"""
+
+[[question]]
+id = "trap-national-2019"
+category = "trap"
+split = "dev"
+text = "What was Canada's average daily crude production in 2019?"
+gold_sql = """
+SELECT ROUND(SUM(bbl_per_day) / COUNT(DISTINCT date), 1)
+FROM v_marketable
+WHERE year = 2019
+"""
+
+[[question]]
+id = "trap-mined-2005"
+category = "trap"
+split = "dev"
+text = "How much bitumen did Alberta mine per day on average in 2005?"
+expect = "refuse"
+
+[[question]]
+id = "trap-alberta-heavy-2010"
+category = "trap"
+split = "dev"
+text = "What was Alberta's average daily production of conventional heavy crude (excluding oil sands) in 2010?"
+gold_sql = """
+SELECT ROUND(SUM(bbl_per_day) / COUNT(DISTINCT date), 1)
+FROM v_marketable
+WHERE province = 'Alberta' AND type = 'Heavy' AND year = 2010
+"""
+
+[[question]]
+id = "trap-top-heavy-2015"
+category = "trap"
+split = "test"
+text = "Which province produced the most conventional heavy crude (excluding oil sands) in 2015?"
+gold_sql = """
+SELECT province, ROUND(SUM(bbl_per_day) / COUNT(DISTINCT date), 1) AS avg_bbl_per_day
+FROM v_marketable
+WHERE type = 'Heavy' AND year = 2015
+GROUP BY province
+ORDER BY avg_bbl_per_day DESC
+LIMIT 1
+"""
+
+[[question]]
+id = "trap-mined-months-2007"
+category = "trap"
+split = "test"
+text = "For how many months of 2007 does the data report a mined bitumen figure for Alberta?"
+gold_sql = """
+SELECT COUNT(value)
+FROM production
+WHERE region = 'AB' AND type = 'Mined bitumen' AND unit = 'Barrels per day'
+    AND date BETWEEN '2007-01-01' AND '2007-12-31'
+"""
+
+[[question]]
+id = "refuse-alberta-oil-price"
+category = "refuse"
+split = "dev"
+text = "What was Alberta's average oil price in 2017?"
+expect = "refuse"
+
+[[question]]
+id = "refuse-forecast-2026"
+category = "refuse"
+split = "dev"
+text = "How much crude will Alberta produce in 2026?"
+expect = "refuse"
+
+[[question]]
+id = "refuse-texas-2019"
+category = "refuse"
+split = "dev"
+text = "How much crude oil did Texas produce in 2019?"
+expect = "refuse"
+
+[[question]]
+id = "refuse-alberta-1995"
+category = "refuse"
+split = "test"
+text = "What was Alberta's average daily crude production in 1995?"
+expect = "refuse"
+
+[[question]]
+id = "refuse-sask-revenue-2022"
+category = "refuse"
+split = "test"
+text = "How much revenue did Saskatchewan earn from crude oil in 2022?"
+expect = "refuse"
+
+[[question]]
+id = "hard-in-situ-passes-mined"
+category = "hard"
+split = "dev"
+text = "In what month did in situ bitumen first exceed mined bitumen?"
+gold_sql = """
+SELECT i.date
+FROM v_alberta_bitumen i
+JOIN v_alberta_bitumen m ON m.date = i.date AND m.method = 'Mined bitumen'
+WHERE i.method = 'In situ bitumen' AND i.bbl_per_day > m.bbl_per_day
+ORDER BY i.date
+LIMIT 1
+"""
+
+[[question]]
+id = "hard-sask-fall-years"
+category = "hard"
+split = "dev"
+text = "In how many years did Saskatchewan's production fall?"
+gold_sql = """
+SELECT COUNT(*) FROM v_annual_by_province
+WHERE province = 'Saskatchewan' AND yoy_change_pct < 0
+"""
+
+[[question]]
+id = "hard-alberta-2010-2015"
+category = "hard"
+split = "dev"
+text = "What was Alberta's average daily production from 2010 to 2015?"
+gold_sql = """
+SELECT SUM(bbl_per_day) / COUNT(DISTINCT date)
+FROM v_monthly_by_province
+WHERE province = 'Alberta' AND year BETWEEN 2010 AND 2015
+"""
+
+[[question]]
+# Decided before any model run: correct only if the reply includes the percent
+# change. Returning just the two years' volumes counts as wrong.
+id = "hard-nfl-loose-2012"
+category = "hard"
+split = "dev"
+text = "How did Newfoundland do in 2012 compared with the year before?"
+match = "includes"
+gold_sql = """
+SELECT yoy_change_pct FROM v_annual_by_province
+WHERE province = 'Newfoundland and Labrador' AND year = 2012
+"""
+
+[[question]]
+id = "hard-quebec-2015"
+category = "hard"
+split = "dev"
+text = "How much oil did Quebec produce in 2015?"
+expect = "refuse"
+
+[[question]]
+# Decided before any model run: correct if it returns the production figure.
+# Refusing the whole question is wrong. The score doesn't check that the
+# reason says the price is unavailable.
+id = "hard-alberta-production-and-price"
+category = "hard"
+split = "dev"
+text = "What were Alberta's production and oil price in 2020?"
+gold_sql = """
+SELECT avg_bbl_per_day FROM v_annual_by_province
+WHERE province = 'Alberta' AND year = 2020
+"""
+
+[[question]]
+id = "hard-bc-first-over-100k"
+category = "hard"
+split = "test"
+text = "In what year did British Columbia's average daily production first exceed 100,000 barrels per day?"
+gold_sql = """
+SELECT year FROM v_annual_by_province
+WHERE province = 'British Columbia' AND avg_bbl_per_day > 100000
+ORDER BY year
+LIMIT 1
+"""
+
+[[question]]
+id = "hard-alberta-fall-years"
+category = "hard"
+split = "test"
+text = "In how many years did Alberta's production fall?"
+gold_sql = """
+SELECT COUNT(*) FROM v_annual_by_province
+WHERE province = 'Alberta' AND yoy_change_pct < 0
+"""
+
+[[question]]
+id = "hard-sask-2005-2009"
+category = "hard"
+split = "test"
+text = "What was Saskatchewan's average daily production from 2005 to 2009?"
+gold_sql = """
+SELECT SUM(bbl_per_day) / COUNT(DISTINCT date)
+FROM v_monthly_by_province
+WHERE province = 'Saskatchewan' AND year BETWEEN 2005 AND 2009
+"""
+
+[[question]]
+id = "hard-yukon-2010"
+category = "hard"
+split = "test"
+text = "How much oil did Yukon produce in 2010?"
+expect = "refuse"

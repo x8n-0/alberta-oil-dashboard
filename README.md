@@ -4,6 +4,9 @@ An interactive Tableau dashboard of Canada's crude oil production by province an
 
 **Dashboard:** https://public.tableau.com/app/profile/samuel.yoma/viz/Productionovertime/Dashboard1
 
+## Ask the data
+A command-line assistant answers questions about this data by having Claude write SQL, then running it against the database. See [assistant/README.md](assistant/README.md).
+
 ## Data
 Canada Energy Regulator, *Estimated Crude Oil Production by Province*, Open Government Licence - Canada.
 - Dataset page: https://open.canada.ca/data/en/dataset/f83f252c-bb16-439d-8441-5a4157b924fd

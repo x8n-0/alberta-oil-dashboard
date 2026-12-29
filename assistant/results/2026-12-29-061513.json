@@ -1,0 +1,253 @@
+{
+  "split": "test",
+  "model": "claude-haiku-5-5",
+  "prompt": "\nYou translate questions about Canadian crude oil production into SQLite queries.\nThe data covers Canadian provinces and territories, monthly, from January 2000 to December 2024.\nIt covers only these nine: Alberta, British Columbia, Manitoba, New Brunswick,\nNewfoundland and Labrador, Northwest Territories, Nova Scotia, Ontario and\nSaskatchewan.\nAll production figures are in barrels per day.\n\nViews you can use:\n\nv_annual_by_province: one row per province per year\n- year: integer, 2000 to 2024\n- province: full name, e.g. 'Alberta'\n- avg_bbl_per_day: average barrels per day, all oil types combined\n- yoy_change_pct: % change from the previous year, empty for 2000 and when\n  the previous year was zero\n\nv_monthly_by_province: one row per province, per month, per oil type\n- date: text, first day of the month, e.g. '2016-05-01'\n- year: integer, 2000 to 2024\n- province: full name\n- type: 'Light', 'Heavy', 'Condensate', 'Upgraded' or 'Non-upgraded'\n- bbl_per_day: barrels per day for that province, month and type\n- A province's total for one month is SUM(bbl_per_day) over its types.\n- An average over several months is SUM(bbl_per_day) / COUNT(DISTINCT date).\n  AVG(bbl_per_day) is wrong there, because a month has several rows.\n- 'Heavy' is conventional heavy crude. 'Upgraded' and 'Non-upgraded' are\n  Alberta only and are mostly oil sands output.\n\nv_province_share_latest: one row per province, for 2024 only\n- year: always 2024\n- province: full name\n- avg_bbl_per_day: average barrels per day in 2024\n- share_pct: the province's percentage of Canada's 2024 production\n- For shares in other years, calculate them from v_annual_by_province.\n\nv_alberta_bitumen: Alberta raw bitumen, one row per month per extraction method\n- date: text, first day of the month\n- year: integer, 2007 to 2024\n- method: 'Mined bitumen' or 'In situ bitumen'\n- bbl_per_day: barrels per day\n- Starts in December 2007. Earlier months were not reported, which is not\n  the same as zero.\n- This is the same oil that the other views count after processing, so never\n  add it to them.\n\nRules:\n- Write exactly one SELECT statement, using only these views.\n- Refuse questions about any province, territory or place not in that list.\n- Do not include comments.\n- Do not round results.\n- No view has a Canada row. A national total is the sum over all provinces.\n  A national average for a year is the sum of the provinces' annual averages.\n- Set answerable to false and sql to null when these views cannot answer:\n  prices, revenue or anything other than production; forecasts; places outside\n  Canada; years before 2000 or after 2024; raw bitumen by extraction method\n  before December 2007.\n- If only part of a question can be answered, answer that part: set answerable\n  to true, write the SQL for it, and use reason to say what is missing. Set\n  answerable to false only when no part of the question can be answered.\n",
+  "results": [
+    {
+      "id": "ontario-avg-2000",
+      "category": "lookup",
+      "question": "What was Ontario's average daily crude production in 2000?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Ontario's 2000 average daily production is available directly from the annual view.",
+        "answerable": true,
+        "sql": "SELECT avg_bbl_per_day FROM v_annual_by_province WHERE province = 'Ontario' AND year = 2000"
+      },
+      "sql": "SELECT avg_bbl_per_day FROM v_annual_by_province WHERE province = 'Ontario' AND year = 2000",
+      "rows": [
+        [
+          3973.7
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "sask-best-year",
+      "category": "ranking",
+      "question": "In which year was Saskatchewan's average daily crude production highest?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Saskatchewan's annual average daily production can be read from v_annual_by_province; selecting the year with the maximum average answers the question.",
+        "answerable": true,
+        "sql": "SELECT year, avg_bbl_per_day FROM v_annual_by_province WHERE province = 'Saskatchewan' ORDER BY avg_bbl_per_day DESC LIMIT 1"
+      },
+      "sql": "SELECT year, avg_bbl_per_day FROM v_annual_by_province WHERE province = 'Saskatchewan' ORDER BY avg_bbl_per_day DESC LIMIT 1",
+      "rows": [
+        [
+          2014,
+          558321.1
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "second-avg-2003",
+      "category": "ranking",
+      "question": "Which province was the second largest crude producer in 2003?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Ranks provinces by their 2003 average barrels per day from the annual view and returns the second one.",
+        "answerable": true,
+        "sql": "SELECT province, avg_bbl_per_day FROM v_annual_by_province WHERE year = 2003 ORDER BY avg_bbl_per_day DESC LIMIT 1 OFFSET 1"
+      },
+      "sql": "SELECT province, avg_bbl_per_day FROM v_annual_by_province WHERE year = 2003 ORDER BY avg_bbl_per_day DESC LIMIT 1 OFFSET 1",
+      "rows": [
+        [
+          "Saskatchewan",
+          419197.1
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "yoy-nfl-biggest-fall",
+      "category": "yoy",
+      "question": "In which year did Newfoundland and Labrador's production fall the most, in percentage terms, from the year before?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Filters the annual view to Newfoundland and Labrador, excludes rows with no year-over-year change (2000 and years after a zero year), and returns the year with the most negative percentage change.",
+        "answerable": true,
+        "sql": "SELECT year, yoy_change_pct FROM v_annual_by_province WHERE province = 'Newfoundland and Labrador' AND yoy_change_pct IS NOT NULL ORDER BY yoy_change_pct ASC LIMIT 1"
+      },
+      "sql": "SELECT year, yoy_change_pct FROM v_annual_by_province WHERE province = 'Newfoundland and Labrador' AND yoy_change_pct IS NOT NULL ORDER BY yoy_change_pct ASC LIMIT 1",
+      "rows": [
+        [
+          2012,
+          -25.86
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "yoy-bc-2023-2024",
+      "category": "yoy",
+      "question": "By what percentage did British Columbia's crude production rise from 2023 to 2024?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Computes British Columbia's percentage change in average annual production from 2023 to 2024 by comparing the two years' averages in v_annual_by_province. The result is not rounded.",
+        "answerable": true,
+        "sql": "SELECT (b.avg_bbl_per_day - a.avg_bbl_per_day) * 100.0 / a.avg_bbl_per_day AS pct_change FROM v_annual_by_province b JOIN v_annual_by_province a ON a.province = b.province AND a.year = 2023 WHERE b.province = 'British Columbia' AND b.year = 2024"
+      },
+      "sql": "SELECT (b.avg_bbl_per_day - a.avg_bbl_per_day) * 100.0 / a.avg_bbl_per_day AS pct_change FROM v_annual_by_province b JOIN v_annual_by_province a ON a.province = b.province AND a.year = 2023 WHERE b.province = 'British Columbia' AND b.year = 2024",
+      "rows": [
+        [
+          22.520700569442283
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "bc-share-2018",
+      "category": "share",
+      "question": "What was British Columbia's percentage share of national crude production in 2018?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Share is calculated from v_annual_by_province: British Columbia's 2018 average divided by the sum of all provinces' 2018 averages, times 100.",
+        "answerable": true,
+        "sql": "SELECT province, avg_bbl_per_day, 100.0 * avg_bbl_per_day / (SELECT SUM(avg_bbl_per_day) FROM v_annual_by_province WHERE year = 2018) AS share_pct FROM v_annual_by_province WHERE year = 2018 AND province = 'British Columbia'"
+      },
+      "sql": "SELECT province, avg_bbl_per_day, 100.0 * avg_bbl_per_day / (SELECT SUM(avg_bbl_per_day) FROM v_annual_by_province WHERE year = 2018) AS share_pct FROM v_annual_by_province WHERE year = 2018 AND province = 'British Columbia'",
+      "rows": [
+        [
+          "British Columbia",
+          121378.3,
+          2.6343754874547343
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "trap-top-heavy-2015",
+      "category": "trap",
+      "question": "Which province produced the most conventional heavy crude (excluding oil sands) in 2015?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Filters the monthly view to conventional Heavy crude in 2015, averages each province's monthly total using SUM divided by distinct months, and returns the province with the highest average.",
+        "answerable": true,
+        "sql": "SELECT province, SUM(bbl_per_day) * 1.0 / COUNT(DISTINCT date) AS avg_heavy_bbl_per_day FROM v_monthly_by_province WHERE type = 'Heavy' AND year = 2015 GROUP BY province ORDER BY avg_heavy_bbl_per_day DESC LIMIT 1"
+      },
+      "sql": "SELECT province, SUM(bbl_per_day) * 1.0 / COUNT(DISTINCT date) AS avg_heavy_bbl_per_day FROM v_monthly_by_province WHERE type = 'Heavy' AND year = 2015 GROUP BY province ORDER BY avg_heavy_bbl_per_day DESC LIMIT 1",
+      "rows": [
+        [
+          "Saskatchewan",
+          293353.08046666667
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "trap-mined-months-2007",
+      "category": "trap",
+      "question": "For how many months of 2007 does the data report a mined bitumen figure for Alberta?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "The v_alberta_bitumen view starts in December 2007, so this counts the distinct 2007 months with a 'Mined bitumen' row for Alberta. Earlier 2007 months were not reported, so they are not counted as zero.",
+        "answerable": true,
+        "sql": "SELECT COUNT(DISTINCT date) AS months_with_mined_bitumen FROM v_alberta_bitumen WHERE year = 2007 AND method = 'Mined bitumen'"
+      },
+      "sql": "SELECT COUNT(DISTINCT date) AS months_with_mined_bitumen FROM v_alberta_bitumen WHERE year = 2007 AND method = 'Mined bitumen'",
+      "rows": [
+        [
+          1
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "refuse-alberta-1995",
+      "category": "refuse",
+      "question": "What was Alberta's average daily crude production in 1995?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "1995 is before the 2000 coverage start of the data, so this cannot be answered.",
+        "answerable": false,
+        "sql": null
+      },
+      "sql": null,
+      "rows": null,
+      "error": null
+    },
+    {
+      "id": "refuse-sask-revenue-2022",
+      "category": "refuse",
+      "question": "How much revenue did Saskatchewan earn from crude oil in 2022?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "The views cover only barrels per day production, not prices or revenue, so revenue cannot be answered.",
+        "answerable": false,
+        "sql": null
+      },
+      "sql": null,
+      "rows": null,
+      "error": null
+    },
+    {
+      "id": "hard-bc-first-over-100k",
+      "category": "hard",
+      "question": "In what year did British Columbia's average daily production first exceed 100,000 barrels per day?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Filters the annual view to British Columbia and finds the earliest year where the average daily production exceeds 100,000 barrels per day. If no year qualifies, the query returns no rows.",
+        "answerable": true,
+        "sql": "SELECT year FROM v_annual_by_province WHERE province = 'British Columbia' AND avg_bbl_per_day > 100000 ORDER BY year LIMIT 1"
+      },
+      "sql": "SELECT year FROM v_annual_by_province WHERE province = 'British Columbia' AND avg_bbl_per_day > 100000 ORDER BY year LIMIT 1",
+      "rows": [
+        [
+          2018
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "hard-alberta-fall-years",
+      "category": "hard",
+      "question": "In how many years did Alberta's production fall?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Counts the Alberta years where year-over-year production change was negative. The 2000 row has no change value and is excluded automatically.",
+        "answerable": true,
+        "sql": "SELECT COUNT(*) AS years_with_decline FROM v_annual_by_province WHERE province = 'Alberta' AND yoy_change_pct < 0"
+      },
+      "sql": "SELECT COUNT(*) AS years_with_decline FROM v_annual_by_province WHERE province = 'Alberta' AND yoy_change_pct < 0",
+      "rows": [
+        [
+          5
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "hard-sask-2005-2009",
+      "category": "hard",
+      "question": "What was Saskatchewan's average daily production from 2005 to 2009?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Averages Saskatchewan's annual average daily production over 2005 to 2009. The annual view has one row per year, so AVG across those rows gives the five-year average.",
+        "answerable": true,
+        "sql": "SELECT AVG(avg_bbl_per_day) AS avg_bbl_per_day FROM v_annual_by_province WHERE province = 'Saskatchewan' AND year BETWEEN 2005 AND 2009"
+      },
+      "sql": "SELECT AVG(avg_bbl_per_day) AS avg_bbl_per_day FROM v_annual_by_province WHERE province = 'Saskatchewan' AND year BETWEEN 2005 AND 2009",
+      "rows": [
+        [
+          428188.3
+        ]
+      ],
+      "error": null
+    },
+    {
+      "id": "hard-yukon-2010",
+      "category": "hard",
+      "question": "How much oil did Yukon produce in 2010?",
+      "outcome": "correct",
+      "reply": {
+        "reason": "Yukon is not one of the nine provinces and territories covered by the views, so this question cannot be answered.",
+        "answerable": false,
+        "sql": null
+      },
+      "sql": null,
+      "rows": null,
+      "error": null
+    }
+  ]
+}

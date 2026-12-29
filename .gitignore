@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 *.twbx.bak
+.env
+assistant/logs/*
